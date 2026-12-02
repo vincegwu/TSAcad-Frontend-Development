@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+       <meta charset="UTF-8">
+       <title>Student Registration Form</title>
+       <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+
+    <body>
+        <h1>Student Registration Form</h1>
+        <p>All New Students are welcome to this page. This registration form is for the enrollment of new students.</p>
+        <form action="./submit-page" method="post" enctype="multipart/form-data">
+
+    <!-- Personal Information -->
+
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                   
+                <p>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+                </p>
+
+                <p>
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age">
+                </p>
+
+                <p>
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="Non-binary" name="gender" value="Non-binary">
+                    <label for="Non-binary">Non-binary</label>
+                    <input type="radio" id="other" name="gender" value="Prefer not to say">
+                    <label for="other">Prefer not to say</label>
+                </p>
+            </fieldset>
+
+    <!-- Academic Information -->    
+            <fieldset>
+                <legend>Academic Information</legend>
+                <p>
+                    <label for="sid">Student ID:</label>
+                    <input type="text" id="sid" name="sid">
+                </p>
+
+                <p>
+                    <label for="department">Department:</label>
+                    <select name="department" id="department">
+                        <option value="">--Select Department--</option>
+                        <option value="computer science">Computer Science</option>
+                        <option value="information technology">Information Technology</option>
+                        <option value="software engineering">Software Engineering</option>
+                        <option value="cyber security">Cyber Security</option>
+                        <option value="data science">Data Science</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="level">Study Level:</label>
+                    <select name="level" id="level">
+                        <option value="">--Select Study Level--</option>
+                        <option value="100">100 Level</option>
+                        <option value="200">200 Level</option>
+                        <option value="300">300 Level</option>
+                        <option value="400">400 Level</option>
+                        <option value="500">500 Level</option>
+                    </select>
+                </p>
+            </fieldset>
+    
+    <!-- Courses of Interest-->        
+            <fieldset>
+                <legend>Courses of Interest</legend>
+                <label>Choose Course:</label>
+                <input type="checkbox" id="html" name="course" value="html">
+                <label for="html">HTML</label>
+
+                <input type="checkbox" id="css" name="course" value="css">
+                <label for="css">CSS</label>
+
+                <input type="checkbox" id="javascript" name="course" value="javascript">
+                <label for="javascript">JavaScript</label>
+
+                <input type="checkbox" id="react" name="course" value="react">
+                <label for="react">React</label>
+
+                <input type="checkbox" id="nodejs" name="course" value="nodejs">
+                <label for="nodejs">Node.js</label>
+            </fieldset>
+
+    <!-- Programming Experience with Range Slider -->
+            <fieldset>
+                <legend>Programming Experience</legend>
+            
+            <label for="experience">Rate your programming experience (1-10):</label>
+            <br><br>
+            <span>Beginner</span>
+            <input type="range" id="experience" name="experience" min="1" max="10" value="5">
+            <span>Expert</span>
+            </fieldset>
+
+    <!-- Address Information -->
+             <fieldset>
+                <legend>Contact Information</legend>
+                <p>
+                <label for="country">Country:</label>
+                <select name="country" id="country">
+                    <option value="">--Choose Country--</option>
+                    <option value="nigeria">Nigeria</option>
+                    <option value="ghana">Ghana</option>
+                    <option value="cameroun">Cameroun</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="niger">Niger</option>
+                    <option value="southafrica">South Africa</option>
+                    <option value="unitedkingdom">United Kingdom</option>
+                    <option value="us">United States</option>
+                </select>
+                </p>
+
+                <p>
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city">
+                </p>
+
+                <p>
+                    <label for="address">Home Address:</label>
+                    <textarea id="address" name="address" rows="5" cols="40"></textarea>
+                </p>
+             </fieldset>        
+
+    <!-- Account Setup -->
+     <!-- Password matching will be validated using JavaScript -->
+             <fieldset>
+                <legend>Account Setup</legend>
+                <p>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username">
+                </p>
+
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </p>
+
+                <p>
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                </p>
+             </fieldset>
+
+    <!-- Passport Photograph and Transcript Uploads -->
+             <fieldset>
+                <legend>Uploads</legend>
+                <p>
+                    <label for="photo">Passport Photograph:</label>
+                    <input type="file" id="photo" name="photo">
+                </p>
+
+                <p>
+                    <label for="transcript">Academic Transcript:</label>
+                    <input type="file" id="transcript" name="transcript">
+                </p>
+             </fieldset>
+
+    <!-- Terms and Conditions-->
+             <p>
+                <input type="checkbox" id="terms" name="terms" value="terms" required>
+                <label for="terms">I agree to the Terms and Conditions</label>
+             </p>
+    <!-- Submit and Reset Buttons-->
+             <hr>
+             <p>
+                <button>Submit Registration</button>
+                <button type="reset">Clear Form</button>
+            </p>
+        </form>
+    </body>
+
+
+</html>

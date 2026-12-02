@@ -15,6 +15,8 @@ TSAcad-Frontend-Development/
 │   ├── exercise-3/             # Products page, nested menus, file download
 │   │   ├── products.html
 │   │   └── IT Hardware Brochure.pdf
+│   ├── exercise-4/             # Student registration form (HTML only)
+│   │   └── student-registration.html
 │   └── screenshots/
 ├── Task-One/                   # Come Again Restaurant menu page
 │   ├── index.html
@@ -33,6 +35,7 @@ TSAcad-Frontend-Development/
 | [Exercise 1](Practice/exercise1.html) | My Favourite Foods | Headings, unordered lists (`<ul>`), ordered lists (`<ol>`), definition lists (`<dl>`), external links |
 | [Exercise 2](Practice/exercise-2/index.html) | Multi-page Website | Linking pages with relative paths, `<nav>`, `aria-current`, breadcrumbs, in-page anchor links, `mailto:` and `tel:` links, `<main>`, `<section>`, `<footer>` |
 | [Exercise 3](Practice/exercise-3/products.html) | Products Page | Nested navigation menus, accessible navigation with `aria-label`, linking across folders, downloadable files (PDF) |
+| [Exercise 4](Practice/exercise-4/student-registration.html) | Student Registration Form | A complete registration form built with HTML only: `<form>`, `<fieldset>`, `<legend>`, `<label for>`, text, email, tel, date, number, password, and file inputs, radio buttons, checkboxes, `<select>` dropdowns, a range slider, `<textarea>`, `required` validation, and submit/reset buttons |
 
 #### Practice Screenshots
 
@@ -47,6 +50,41 @@ TSAcad-Frontend-Development/
 **Exercise 3: Products page**
 
 ![Exercise 3 products page](Practice/screenshots/Exercise-3-product-page.png)
+
+#### Exercise 4: Student Registration Form
+
+The goal was to build a full student registration form using only HTML, with no CSS or JavaScript. The form is split into sections, each wrapped in a `<fieldset>` with a `<legend>`:
+
+- **Personal Information:** full name, email, phone, date of birth, age, and gender (radio buttons)
+- **Academic Information:** student ID, plus department and study level as `<select>` dropdowns
+- **Courses of Interest:** HTML, CSS, JavaScript, React, and Node.js as checkboxes
+- **Programming Experience:** a 1 to 10 range slider from Beginner to Expert
+- **Contact Information:** country dropdown, city, and a `<textarea>` for the home address
+- **Account Setup:** username, password, and confirm password
+- **Uploads:** passport photograph and academic transcript file inputs
+- **Terms and Conditions:** a required checkbox, followed by Submit and Clear Form (`type="reset"`) buttons
+
+What I practised:
+
+- Pairing every `<label>` with its input through matching `for` and `id` values
+- Choosing the right input `type` so the browser gives the right keyboard and built-in checks
+- Using the same `name` to group radio buttons (one choice) and checkboxes (many choices)
+- Built-in browser validation with the `required` attribute
+- Form `action` and `method` attributes
+
+> Password matching needs JavaScript, so it will be added later in the training.
+
+**Personal and Academic Information**
+
+![Exercise 4 personal and academic information](Practice/screenshots/Exercise-4-student-registration1.png)
+
+**Courses, Experience, Contact, and Account Setup**
+
+![Exercise 4 courses, experience, contact, and account setup](Practice/screenshots/Exercise-4-student-registration2.png)
+
+**Uploads, Terms, and Buttons**
+
+![Exercise 4 uploads, terms, and buttons](Practice/screenshots/Exercise-4-student-registration3.png)
 
 ### Tasks
 
@@ -96,6 +134,7 @@ How I built it:
 - [x] Semantic HTML (`<nav>`, `<main>`, `<section>`, `<footer>`)
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
+- [x] HTML forms (`<form>`, `<fieldset>`, `<legend>`, `<label>`, input types, `<select>`, `<textarea>`, `required`)
 - [ ] CSS
 - [ ] Responsive design
 - [ ] JavaScript
