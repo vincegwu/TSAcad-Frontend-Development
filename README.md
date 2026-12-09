@@ -6,6 +6,16 @@ This repository tracks my progress through the **TS Academy Frontend Development
 
 ```
 TSAcad-Frontend-Development/
+├── 30-day-challenge/
+│   ├── day-01/                 # About me page
+│   │   └── index.html
+│   ├── day-02/                 # My favourite things (lists and text formatting)
+│   │   └── index.html
+│   └── day-03/                 # Multi-page site with navigation
+│       ├── index.html
+│       ├── about.html
+│       └── pages/
+│           └── contact.html
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -27,6 +37,34 @@ TSAcad-Frontend-Development/
 ```
 
 ## Progress Log
+
+### 30-Day Challenge
+
+| Day | Topic | What I Practised |
+|-----|-------|------------------|
+| [Day 1](30-day-challenge/day-01/index.html) | About Me | Basic HTML document structure, `lang`, `charset` and `viewport` meta tags, `<title>`, `<h1>`, and `<p>` |
+| [Day 2](30-day-challenge/day-02/index.html) | My Favourite Things | Unordered, nested, and ordered lists, `<em>`, `<strong>`, `<mark>`, `<br>`, `<hr>`, and HTML comments |
+| [Day 3](30-day-challenge/day-03/index.html) | Multi-page Website | Navigation across pages and subfolders with relative paths (`./`, `../`), `aria-current="page"`, external links with `target="_blank"` and `rel="noopener noreferrer"`, in-page anchors (`id` and `#top`), `mailto:` and `tel:` links |
+
+#### 30-Day Challenge Screenshots
+
+**Day 1: About Me**
+
+![Day 1 about me](30-day-challenge/day-01/day-01-screenshot.png)
+
+**Day 2: My Favourite Things**
+
+![Day 2 my favourite things](30-day-challenge/day-02/day-02-screenshot.png)
+
+**Day 3: Multi-page Website**
+
+| Home | About | Contact |
+|------|-------|---------|
+| ![Day 3 home page](30-day-challenge/day-03/day-03-screenshot.home.png) | ![Day 3 about page](30-day-challenge/day-03/day-03-screenshot.about.png) | ![Day 3 contact page](30-day-challenge/day-03/day-03-screenshot.contact.png) |
+
+Folder structure, with the contact page kept in a `pages/` subfolder:
+
+![Day 3 folder structure](30-day-challenge/day-03/day-03-screenshot.folder.png)
 
 ### Practice Exercises
 
@@ -130,7 +168,8 @@ How I built it:
 - [x] HTML document structure (`<!DOCTYPE>`, `<head>`, `<body>`, meta tags)
 - [x] Headings, paragraphs, and text formatting
 - [x] Ordered, unordered, nested, and definition lists
-- [x] Hyperlinks: external, relative, in-page anchors, email, phone, and file downloads
+- [x] Hyperlinks: external (opening safely in a new tab), relative across subfolders, in-page anchors, email, phone, and file downloads
+- [x] HTML comments
 - [x] Semantic HTML (`<nav>`, `<main>`, `<section>`, `<footer>`)
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
