@@ -11,11 +11,18 @@ TSAcad-Frontend-Development/
 │   │   └── index.html
 │   ├── day-02/                 # My favourite things (lists and text formatting)
 │   │   └── index.html
-│   └── day-03/                 # Multi-page site with navigation
+│   ├── day-03/                 # Multi-page site with navigation
+│   │   ├── index.html
+│   │   ├── about.html
+│   │   └── pages/
+│   │       └── contact.html
+│   └── day-04/                 # Images, audio, video, and embedded YouTube
 │       ├── index.html
-│       ├── about.html
-│       └── pages/
-│           └── contact.html
+│       ├── images/
+│       │   └── ripe-orange.jpg
+│       └── media/
+│           ├── evening-ride.mp4
+│           └── tunetank-emotional-classical-484234.mp3
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -45,6 +52,7 @@ TSAcad-Frontend-Development/
 | [Day 1](30-day-challenge/day-01/index.html) | About Me | Basic HTML document structure, `lang`, `charset` and `viewport` meta tags, `<title>`, `<h1>`, and `<p>` |
 | [Day 2](30-day-challenge/day-02/index.html) | My Favourite Things | Unordered, nested, and ordered lists, `<em>`, `<strong>`, `<mark>`, `<br>`, `<hr>`, and HTML comments |
 | [Day 3](30-day-challenge/day-03/index.html) | Multi-page Website | Navigation across pages and subfolders with relative paths (`./`, `../`), `aria-current="page"`, external links with `target="_blank"` and `rel="noopener noreferrer"`, in-page anchors (`id` and `#top`), `mailto:` and `tel:` links |
+| [Day 4](30-day-challenge/day-04/index.html) | Multimedia | Images with `alt`, `width`, and `loading="lazy"`, a clickable image wrapped in `<a>`, `<figure>` and `<figcaption>`, `<audio>` and `<video>` with `controls` and multiple `<source>` fallbacks, and embedding a YouTube video with `<iframe>` |
 
 #### 30-Day Challenge Screenshots
 
@@ -65,6 +73,16 @@ TSAcad-Frontend-Development/
 Folder structure, with the contact page kept in a `pages/` subfolder:
 
 ![Day 3 folder structure](30-day-challenge/day-03/day-03-screenshot.folder.png)
+
+**Day 4: Multimedia**
+
+| Image | Music |
+|-------|-------|
+| ![Day 4 clickable image](30-day-challenge/day-04/day-04-screenshot-image.png) | ![Day 4 audio player](30-day-challenge/day-04/day-04-screenshot-music.png) |
+
+| Video | YouTube |
+|-------|---------|
+| ![Day 4 video player](30-day-challenge/day-04/day-04-screenshot-video.png) | ![Day 4 embedded YouTube video](30-day-challenge/day-04/day-04-screenshot-youtube.png) |
 
 ### Practice Exercises
 
@@ -170,6 +188,7 @@ How I built it:
 - [x] Ordered, unordered, nested, and definition lists
 - [x] Hyperlinks: external (opening safely in a new tab), relative across subfolders, in-page anchors, email, phone, and file downloads
 - [x] HTML comments
+- [x] Images and multimedia (`<img>`, `<figure>`, `<figcaption>`, `<audio>`, `<video>`, `<source>`, `<iframe>` embeds)
 - [x] Semantic HTML (`<nav>`, `<main>`, `<section>`, `<footer>`)
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
