@@ -16,13 +16,17 @@ TSAcad-Frontend-Development/
 │   │   ├── about.html
 │   │   └── pages/
 │   │       └── contact.html
-│   └── day-04/                 # Images, audio, video, and embedded YouTube
-│       ├── index.html
-│       ├── images/
-│       │   └── ripe-orange.jpg
-│       └── media/
-│           ├── evening-ride.mp4
-│           └── tunetank-emotional-classical-484234.mp3
+│   ├── day-04/                 # Images, audio, video, and embedded YouTube
+│   │   ├── index.html
+│   │   ├── images/
+│   │   │   └── ripe-orange.jpg
+│   │   └── media/
+│   │       ├── evening-ride.mp4
+│   │       └── tunetank-emotional-classical-484234.mp3
+│   ├── day-05/                 # Weekly class timetable (HTML tables)
+│   │   └── index.html
+│   └── day-06/                 # Student registration form (HTML forms)
+│       └── index.html
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -53,6 +57,8 @@ TSAcad-Frontend-Development/
 | [Day 2](30-day-challenge/day-02/index.html) | My Favourite Things | Unordered, nested, and ordered lists, `<em>`, `<strong>`, `<mark>`, `<br>`, `<hr>`, and HTML comments |
 | [Day 3](30-day-challenge/day-03/index.html) | Multi-page Website | Navigation across pages and subfolders with relative paths (`./`, `../`), `aria-current="page"`, external links with `target="_blank"` and `rel="noopener noreferrer"`, in-page anchors (`id` and `#top`), `mailto:` and `tel:` links |
 | [Day 4](30-day-challenge/day-04/index.html) | Multimedia | Images with `alt`, `width`, and `loading="lazy"`, a clickable image wrapped in `<a>`, `<figure>` and `<figcaption>`, `<audio>` and `<video>` with `controls` and multiple `<source>` fallbacks, and embedding a YouTube video with `<iframe>` |
+| [Day 5](30-day-challenge/day-05/index.html) | Weekly Class Timetable | HTML tables with `<caption>`, `<thead>`, `<tbody>`, and `<tfoot>`, `<th scope="col">` and `<th scope="row">` headers, `rowspan` for a two-hour lesson, `colspan` for a break across all days, and `border`, `cellspacing`, and `cellpadding` |
+| [Day 6](30-day-challenge/day-06/index.html) | Student Registration Form | `<form>` with `action` and `method`, `<fieldset>` and `<legend>`, `<label for>`, text, email, tel, password, and date inputs, radio buttons, checkboxes, a `<select>` dropdown, `<textarea>`, `required`, and submit/reset buttons |
 
 #### 30-Day Challenge Screenshots
 
@@ -83,6 +89,22 @@ Folder structure, with the contact page kept in a `pages/` subfolder:
 | Video | YouTube |
 |-------|---------|
 | ![Day 4 video player](30-day-challenge/day-04/day-04-screenshot-video.png) | ![Day 4 embedded YouTube video](30-day-challenge/day-04/day-04-screenshot-youtube.png) |
+
+**Day 5: Weekly Class Timetable**
+
+![Day 5 weekly class timetable](30-day-challenge/day-05/day-05-live.png)
+
+Also built on CodePen:
+
+![Day 5 timetable on CodePen](30-day-challenge/day-05/day-05-codepen.png)
+
+**Day 6: Student Registration Form**
+
+![Day 6 student registration form](30-day-challenge/day-06/day-06-form.png)
+
+Also built on CodePen:
+
+![Day 6 registration form on CodePen](30-day-challenge/day-06/day-6-codepen.png)
 
 ### Practice Exercises
 
