@@ -25,8 +25,11 @@ TSAcad-Frontend-Development/
 │   │       └── tunetank-emotional-classical-484234.mp3
 │   ├── day-05/                 # Weekly class timetable (HTML tables)
 │   │   └── index.html
-│   └── day-06/                 # Student registration form (HTML forms)
-│       └── index.html
+│   ├── day-06/                 # Student registration form (HTML forms)
+│   │   └── index.html
+│   └── day-07/                 # Semantic page layout with a favicon
+│       ├── index.html
+│       └── favi.png
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -61,6 +64,7 @@ TSAcad-Frontend-Development/
 | [Day 4](30-day-challenge/day-04/index.html) | Multimedia | Images with `alt`, `width`, and `loading="lazy"`, a clickable image wrapped in `<a>`, `<figure>` and `<figcaption>`, `<audio>` and `<video>` with `controls` and multiple `<source>` fallbacks, and embedding a YouTube video with `<iframe>` |
 | [Day 5](30-day-challenge/day-05/index.html) | Weekly Class Timetable | HTML tables with `<caption>`, `<thead>`, `<tbody>`, and `<tfoot>`, `<th scope="col">` and `<th scope="row">` headers, `rowspan` for a two-hour lesson, `colspan` for a break across all days, and `border`, `cellspacing`, and `cellpadding` |
 | [Day 6](30-day-challenge/day-06/index.html) | Student Registration Form | `<form>` with `action` and `method`, `<fieldset>` and `<legend>`, `<label for>`, text, email, tel, password, and date inputs, radio buttons, checkboxes, a `<select>` dropdown, `<textarea>`, `required`, and submit/reset buttons |
+| [Day 7](30-day-challenge/day-07/index.html) | Semantic Page Layout | A favicon with `<link rel="icon">`, `description` and `author` meta tags, `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, and `<footer>`, in-page navigation to section `id`s, a logical heading order (`<h1>` to `<h3>`), and inspecting the page structure with browser DevTools |
 
 #### 30-Day Challenge Screenshots
 
@@ -107,6 +111,12 @@ Also built on CodePen:
 Also built on CodePen:
 
 ![Day 6 registration form on CodePen](30-day-challenge/day-06/day-6-codepen.png)
+
+**Day 7: Semantic Page Layout**
+
+The page structure inspected in the browser DevTools Elements panel:
+
+![Day 7 page structure in DevTools](30-day-challenge/day-07/day-07-devtools.png)
 
 ### Practice Exercises
 
@@ -241,7 +251,7 @@ How I built it:
 
 ## Skills Covered So Far
 
-- [x] HTML document structure (`<!DOCTYPE>`, `<head>`, `<body>`, meta tags)
+- [x] HTML document structure (`<!DOCTYPE>`, `<head>`, `<body>`, meta tags, favicon)
 - [x] Headings, paragraphs, and text formatting
 - [x] Ordered, unordered, nested, and definition lists
 - [x] Hyperlinks: external (opening safely in a new tab), relative across subfolders, in-page anchors, email, phone, and file downloads
@@ -251,6 +261,7 @@ How I built it:
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
 - [x] HTML forms (`<form>`, `<fieldset>`, `<legend>`, `<label>`, input types, `<select>`, `<textarea>`, `required`)
+- [x] Inspecting page structure with browser DevTools
 - [ ] CSS
 - [ ] Responsive design
 - [ ] JavaScript
