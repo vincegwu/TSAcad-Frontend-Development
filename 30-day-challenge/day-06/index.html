@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6</title>
+</head>
+<body>
+    
+    <h1>Student Registration Form</h1>
+    
+
+    <form action="#" method="post">
+         <fieldset>
+            <legend>Student Details</legend>
+            <p>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                   
+                <p>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+                </p>
+                
+                <p>
+                <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </p>
+
+                <p>
+                    <label for="course">Course:</label>
+                    <select name="course" id="course">
+                        <option value="">--Select Course--</option>
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="javascript">JavaScript</option>
+                    </select>
+                </p>
+
+                <p>
+                <label>Choose Course:</label>
+                <input type="checkbox" id="football" name="interest" value="football">
+                <label for="football">Football</label>
+
+                <input type="checkbox" id="music" name="interest" value="music">
+                <label for="music">Listening to Music</label>
+
+                <input type="checkbox" id="chess" name="interest" value="chess">
+                <label for="chess">Chess</label>
+                </p>
+
+                <p>
+                    <label for="message">Comment:</label>
+                    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+                
+                </p>
+
+                <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Clear Form</button>
+                </p>
+
+         </fieldset>
+    </form>
+</body>
+</html>
