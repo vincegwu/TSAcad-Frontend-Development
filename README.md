@@ -38,6 +38,8 @@ TSAcad-Frontend-Development/
 │   │   └── IT Hardware Brochure.pdf
 │   ├── exercise-4/             # Student registration form (HTML only)
 │   │   └── student-registration.html
+│   ├── exercise-5/             # Personal portfolio page (semantic HTML)
+│   │   └── portfolio.html
 │   └── screenshots/
 ├── Task-One/                   # Come Again Restaurant menu page
 │   ├── index.html
@@ -114,6 +116,7 @@ Also built on CodePen:
 | [Exercise 2](Practice/exercise-2/index.html) | Multi-page Website | Linking pages with relative paths, `<nav>`, `aria-current`, breadcrumbs, in-page anchor links, `mailto:` and `tel:` links, `<main>`, `<section>`, `<footer>` |
 | [Exercise 3](Practice/exercise-3/products.html) | Products Page | Nested navigation menus, accessible navigation with `aria-label`, linking across folders, downloadable files (PDF) |
 | [Exercise 4](Practice/exercise-4/student-registration.html) | Student Registration Form | A complete registration form built with HTML only: `<form>`, `<fieldset>`, `<legend>`, `<label for>`, text, email, tel, date, number, password, and file inputs, radio buttons, checkboxes, `<select>` dropdowns, a range slider, `<textarea>`, `required` validation, and submit/reset buttons |
+| [Exercise 5](Practice/exercise-5/portfolio.html) | Personal Portfolio | A one-page portfolio built with semantic HTML: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<address>`, `<time>`, and `<footer>`, `description` and `author` meta tags, a media gallery with `<figure>`, `<audio>`, `<video>`, and an embedded YouTube video |
 
 #### Practice Screenshots
 
@@ -164,6 +167,39 @@ What I practised:
 
 ![Exercise 4 uploads, terms, and buttons](Practice/screenshots/Exercise-4-student-registration3.png)
 
+#### Exercise 5: Personal Portfolio
+
+The goal was to build a personal portfolio page using only HTML, with each part of the page in the semantic element that describes it:
+
+- **Header:** my name, a short tagline, and the main navigation linking to each section
+- **About Me:** why I am learning frontend development, what excites me about it, and my goals
+- **Skills:** HTML, CSS, and JavaScript, each in its own `<article>`
+- **Projects:** short write-ups of my recipe website, student registration form, and product catalog
+- **Media Gallery:** a profile picture, an audio track, a screen recording, and an embedded YouTube video, each in a `<figure>` with a `<figcaption>`
+- **Learning Resources:** an `<aside>` with links to MDN, W3Schools, and freeCodeCamp
+- **Contact Details:** email and phone links inside `<address>`, and a last-updated date marked up with `<time>`
+- **Footer:** a footer navigation and copyright notice
+
+What I practised:
+
+- Choosing semantic elements (`<header>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`) over plain containers
+- Labelling several `<nav>` elements with `aria-label` so screen readers can tell them apart
+- Keeping block elements such as `<ul>` and `<h3>` out of `<p>`, which may only hold inline content
+- Adding backup `<source>` formats and fallback download links for `<audio>` and `<video>`
+- Writing `description` and `author` meta tags for search engines
+
+**Header and About Me**
+
+![Exercise 5 header](Practice/screenshots/exercise-5-header.png)
+
+**Skills and Projects**
+
+![Exercise 5 skills and projects](Practice/screenshots/exercise-5-skills.png)
+
+**Media Gallery: video and YouTube embed**
+
+![Exercise 5 media gallery](Practice/screenshots/exercise-5-media.png)
+
 ### Tasks
 
 | Task | Project | Description |
@@ -211,7 +247,7 @@ How I built it:
 - [x] Hyperlinks: external (opening safely in a new tab), relative across subfolders, in-page anchors, email, phone, and file downloads
 - [x] HTML comments
 - [x] Images and multimedia (`<img>`, `<figure>`, `<figcaption>`, `<audio>`, `<video>`, `<source>`, `<iframe>` embeds)
-- [x] Semantic HTML (`<nav>`, `<main>`, `<section>`, `<footer>`)
+- [x] Semantic HTML (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<address>`, `<time>`, `<footer>`)
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
 - [x] HTML forms (`<form>`, `<fieldset>`, `<legend>`, `<label>`, input types, `<select>`, `<textarea>`, `required`)
