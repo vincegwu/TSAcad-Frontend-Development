@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 07</title>
+    <meta name="description" content="This website contains egwu oko personal audio, video files, and skills">
+    <meta name="author" content="Egwu Vincent Oko">
+    <link rel="icon" type="image/png" href="favi.png">
+</head>
+<body>
+    <header>
+        <h1>Egwu Vincent Oko</h1>
+        <p>Learning Frontend Development</p>
+        <nav aria-label="Main Navigation">
+            <ul>
+            <li><a href="#image">Favourite Image</a></li>
+            <li><a href="#music">My Music</a></li>
+            <li><a href="#video">My Video</a></li>
+            <li><a href="#skills">Skills</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+<!-- Adding an image and making it clickable -->    
+    <section id="image">
+        <h2>Favourite Image</h2>
+        <figure>
+            <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer"><img src="../day-04/images/ripe-orange.jpg" alt="ripe citrus fruit" width="400" loading="lazy"></a>
+            <figcaption>A Beautiful Ripe Orange</figcaption>
+        </figure>
+    </section>
+
+<!-- Adding an audio with controls -->
+    <section id="music">
+        <h2>My Music</h2>
+        <figure>
+            <audio controls>
+                <source src="../day-04/media/tunetank-emotional-classical-484234.mp3" type="audio/mpeg">
+                <source src="../day-04/media/tunetank-emotional-classical-484234.ogg" type="audio/ogg">
+                <p>Audio is not supported. <a href="../day-04/media/tunetank-emotional-classical-484234.mp3">Download</a></p>
+            </audio>
+            <figcaption>Emotional Classical Music</figcaption>  
+        </figure>
+    </section>
+    
+<!-- Adding a video file with controls -->
+    <section id="video">
+        <h2>My Video</h2>
+        <video controls width="400">
+            <source src="../day-04/media/evening-ride.mp4" type="video/mp4">
+            <source src="../day-04/media/evening-ride.webm" type="video/webm">
+            <p>Video not supported. <a href="../day-04/media/evening-ride.mp4">Download</a></p>
+        </video>
+    </section>
+
+<!-- Skills section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <p>There are three outstanding skills. They include: </p>
+        <article>
+            <h3>HTML</h3>
+            <p>
+                Building structured documents, forms, and data collection interfaces. Designing navigation systems. <br>
+                Understanding accessibility principles, creating semantic page layouts, and organizing information for both humans and machines.    
+            </p>
+        </article>
+        <article>
+            <h3>CSS</h3>
+            <p>
+               Creating attractive interfaces, responsive design, mobile-first development. Presenting information effectively.
+            </p>
+        </article>
+
+        <article>
+            <h3>JavaScript</h3>
+            <p>
+                Knowledgeable in programming fundamentals, problem solving, working with APIs, and data handling.
+            </p>
+        </article>
+    </section>
+    </main>
+
+<!-- Aside section -->
+    <aside>
+        <h2>Learning Resources</h2>
+        <nav aria-label="Learning Resources Navigation">
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/" target="_blank" rel="noopener noreferrer">MDN</a></li>
+            <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+            <li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">FreeCodeCamp</a></li>
+        </ul>
+        </nav>
+    </aside>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>
+        &copy; 2026 Egwu Oko.
+        </p>
+    </footer>
+</body>
+</html>
