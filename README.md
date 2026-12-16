@@ -27,9 +27,22 @@ TSAcad-Frontend-Development/
 │   │   └── index.html
 │   ├── day-06/                 # Student registration form (HTML forms)
 │   │   └── index.html
-│   └── day-07/                 # Semantic page layout with a favicon
-│       ├── index.html
-│       └── favi.png
+│   ├── day-07/                 # Semantic page layout with a favicon
+│   │   ├── index.html
+│   │   └── favi.png
+│   └── day-09/
+│       └── cv-website/         # Multi-page CV website (HTML only)
+│           ├── index.html
+│           ├── images/
+│           │   ├── favi.png
+│           │   └── profile.jpg
+│           ├── media/
+│           │   ├── intro-audio.mp3
+│           │   └── intro-script.txt
+│           └── pages/
+│               ├── education.html
+│               ├── contact.html
+│               └── submit-page.html
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -65,6 +78,7 @@ TSAcad-Frontend-Development/
 | [Day 5](30-day-challenge/day-05/index.html) | Weekly Class Timetable | HTML tables with `<caption>`, `<thead>`, `<tbody>`, and `<tfoot>`, `<th scope="col">` and `<th scope="row">` headers, `rowspan` for a two-hour lesson, `colspan` for a break across all days, and `border`, `cellspacing`, and `cellpadding` |
 | [Day 6](30-day-challenge/day-06/index.html) | Student Registration Form | `<form>` with `action` and `method`, `<fieldset>` and `<legend>`, `<label for>`, text, email, tel, password, and date inputs, radio buttons, checkboxes, a `<select>` dropdown, `<textarea>`, `required`, and submit/reset buttons |
 | [Day 7](30-day-challenge/day-07/index.html) | Semantic Page Layout | A favicon with `<link rel="icon">`, `description` and `author` meta tags, `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, and `<footer>`, in-page navigation to section `id`s, a logical heading order (`<h1>` to `<h3>`), and inspecting the page structure with browser DevTools |
+| [Day 9](30-day-challenge/day-09/cv-website/index.html) | CV Website | Bringing everything together in a multi-page CV: shared header and footer navigation with `aria-current`, a bio, profile photo in a `<figure>`, nested skills lists, ordered goals, an audio intro, an education table, a list of achievements, a contact form that sends to a thank-you page, and contact details in `<address>` |
 
 #### 30-Day Challenge Screenshots
 
@@ -117,6 +131,14 @@ Also built on CodePen:
 The page structure inspected in the browser DevTools Elements panel:
 
 ![Day 7 page structure in DevTools](30-day-challenge/day-07/day-07-devtools.png)
+
+**Day 9: CV Website**
+
+A three-page CV website built with HTML only:
+
+- **Home:** my name, a bio, profile photograph, nested skills lists, my goals as an ordered list, and an audio introduction
+- **Education:** a table of my qualifications (year, institution, qualification) and a list of professional achievements
+- **Contact:** a contact form (country, city, home address, email, and phone) that submits to a thank-you page, plus my email, phone, and LinkedIn links
 
 ### Practice Exercises
 
