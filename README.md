@@ -30,19 +30,33 @@ TSAcad-Frontend-Development/
 │   ├── day-07/                 # Semantic page layout with a favicon
 │   │   ├── index.html
 │   │   └── favi.png
-│   └── day-09/
-│       └── cv-website/         # Multi-page CV website (HTML only)
-│           ├── index.html
-│           ├── images/
-│           │   ├── favi.png
-│           │   └── profile.jpg
-│           ├── media/
-│           │   ├── intro-audio.mp3
-│           │   └── intro-script.txt
-│           └── pages/
-│               ├── education.html
-│               ├── contact.html
-│               └── submit-page.html
+│   ├── day-09/
+│   │   └── cv-website/         # Multi-page CV website (HTML only)
+│   │       ├── index.html
+│   │       ├── images/
+│   │       │   ├── favi.png
+│   │       │   └── profile.jpg
+│   │       ├── media/
+│   │       │   ├── intro-audio.mp3
+│   │       │   └── intro-script.txt
+│   │       └── pages/
+│   │           ├── education.html
+│   │           ├── contact.html
+│   │           └── submit-page.html
+│   └── day-10/                 # CV website styled with an external CSS file
+│       ├── index.html
+│       ├── css/
+│       │   └── style.css
+│       ├── images/
+│       │   ├── favi.png
+│       │   └── profile.jpg
+│       ├── media/
+│       │   ├── intro-audio.mp3
+│       │   └── intro-script.txt
+│       └── pages/
+│           ├── education.html
+│           ├── contact.html
+│           └── submit-page.html
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -79,6 +93,7 @@ TSAcad-Frontend-Development/
 | [Day 6](30-day-challenge/day-06/index.html) | Student Registration Form | `<form>` with `action` and `method`, `<fieldset>` and `<legend>`, `<label for>`, text, email, tel, password, and date inputs, radio buttons, checkboxes, a `<select>` dropdown, `<textarea>`, `required`, and submit/reset buttons |
 | [Day 7](30-day-challenge/day-07/index.html) | Semantic Page Layout | A favicon with `<link rel="icon">`, `description` and `author` meta tags, `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, and `<footer>`, in-page navigation to section `id`s, a logical heading order (`<h1>` to `<h3>`), and inspecting the page structure with browser DevTools |
 | [Day 9](30-day-challenge/day-09/cv-website/index.html) | CV Website | Bringing everything together in a multi-page CV: shared header and footer navigation with `aria-current`, a bio, profile photo in a `<figure>`, nested skills lists, ordered goals, an audio intro, an education table, a list of achievements, a contact form that sends to a thank-you page, and contact details in `<address>` |
+| [Day 10](30-day-challenge/day-10/index.html) | Introduction to CSS | Linking one external stylesheet (`<link rel="stylesheet">`) to every page with relative paths (`css/style.css` and `../css/style.css`), element selectors (`body`, `p`, `table`), grouping selectors (`h1, h2, h3`), a class selector (`.card`), an ID selector (`#main-title`), a descendant selector (`nav a`), the `color`, `background-color`, `text-transform`, `text-decoration`, `border`, `padding`, and `border-collapse` properties, and checking which rules apply in the DevTools Styles panel |
 
 #### 30-Day Challenge Screenshots
 
@@ -139,6 +154,20 @@ A three-page CV website built with HTML only:
 - **Home:** my name, a bio, profile photograph, nested skills lists, my goals as an ordered list, and an audio introduction
 - **Education:** a table of my qualifications (year, institution, qualification) and a list of professional achievements
 - **Contact:** a contact form (country, city, home address, email, and phone) that submits to a thank-you page, plus my email, phone, and LinkedIn links
+
+**Day 10: Introduction to CSS**
+
+The Day 9 CV website, now styled with a single external stylesheet shared by all four pages:
+
+- A light blue-grey page background, blue paragraph text, and dark navy headings
+- The main title shown in capitals with `text-transform: uppercase`
+- Navigation links without underlines
+- White background on the profile section through the `.card` class
+- Table cells with collapsed borders and padding on the Education page
+
+The page with the `p` rule from `style.css` shown in the DevTools Styles panel:
+
+![Day 10 CV website styled with CSS](30-day-challenge/day-10/day-10-screenshot.png)
 
 ### Practice Exercises
 
@@ -283,8 +312,9 @@ How I built it:
 - [x] Basic accessibility (`aria-label`, `aria-current`)
 - [x] HTML tables (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope>`, `rowspan`, `colspan`)
 - [x] HTML forms (`<form>`, `<fieldset>`, `<legend>`, `<label>`, input types, `<select>`, `<textarea>`, `required`)
-- [x] Inspecting page structure with browser DevTools
-- [ ] CSS
+- [x] Inspecting page structure and styles with browser DevTools
+- [x] CSS basics (external stylesheet, element, class, ID, grouping, and descendant selectors, colours, text, and table borders)
+- [ ] CSS layout (box model, Flexbox, Grid)
 - [ ] Responsive design
 - [ ] JavaScript
 - [ ] Frontend frameworks
