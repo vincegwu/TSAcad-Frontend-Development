@@ -1,0 +1,33 @@
+body{
+    background-color:  #f4f7fb;
+}
+
+p{
+    color: blue;
+}
+
+h1, h2, h3{
+    color: #0b2a6b;
+}
+
+.card{
+    background-color: white;
+}
+
+
+#main-title{
+    text-transform: uppercase;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 8px;
+}

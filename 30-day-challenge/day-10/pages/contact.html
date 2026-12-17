@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <meta name="description" content="This is to enable users to supply contact details and access the contact details of Egwu Vincent Oko, a Cloud and DevOps Engineer learning frontend development.">
+    <meta name="author" content="Egwu Vincent Oko">
+    <link rel="icon" type="image/png" href="../images/favi.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Egwu Vincent Oko</h1>
+        <p>Cloud and DevOps Engineer learning Frontend Development.</p>
+        <nav aria-label="Main Navigation">
+            <a href="../index.html">Home</a> |
+            <a href="education.html">Education</a> |
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+
+    <!-- Contact Address Information -->
+        <section id="contact">
+            <h2>Submit Contact Details</h2>
+            <form action="./submit-page.html" method="get">
+             <fieldset>
+                <legend>Contact Information</legend>
+                <p>
+                    <label for="country">Country:</label>
+                    <select name="country" id="country">
+                        <option value="">--Choose Country--</option>
+                        <option value="nigeria">Nigeria</option>
+                        <option value="ghana">Ghana</option>
+                        <option value="cameroon">Cameroon</option>
+                        <option value="kenya">Kenya</option>
+                        <option value="niger">Niger</option>
+                        <option value="southafrica">South Africa</option>
+                        <option value="unitedkingdom">United Kingdom</option>
+                        <option value="us">United States</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city">
+                </p>
+
+                <p>
+                    <label for="address">Home Address:</label>
+                    <textarea id="address" name="address" rows="5" cols="40"></textarea>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+             </fieldset> 
+             
+                <p>
+                    <button type="submit">Submit Contact details</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>   
+        </section>
+
+        <!-- Contact Details -->
+        <section id="contactme">
+            <h2>Contact Me</h2>
+            <address>
+            <p><a href="mailto:egwu.oko@berryexcel.online">egwu.oko@berryexcel.online</a></p>
+            <p><a href="tel:+2348059885277">+2348059885277</a></p>
+            </address>
+
+            <p><a href="https://www.linkedin.com/in/egwu-oko" target="_blank" rel="noopener noreferrer">Connect on Linkedin</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+        <nav aria-label="Footer Navigation">
+            <a href="../index.html">Home</a> |
+            <a href="education.html">Education</a> |
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <p>
+        &copy; 2026 Egwu Oko. All Rights Reserved.
+        </p>
+    </footer>
+</body>
+</html>
