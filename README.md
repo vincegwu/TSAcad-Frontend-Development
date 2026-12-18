@@ -43,20 +43,23 @@ TSAcad-Frontend-Development/
 │   │           ├── education.html
 │   │           ├── contact.html
 │   │           └── submit-page.html
-│   └── day-10/                 # CV website styled with an external CSS file
+│   ├── day-10/                 # CV website styled with an external CSS file
+│   │   ├── index.html
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   ├── images/
+│   │   │   ├── favi.png
+│   │   │   └── profile.jpg
+│   │   ├── media/
+│   │   │   ├── intro-audio.mp3
+│   │   │   └── intro-script.txt
+│   │   └── pages/
+│   │       ├── education.html
+│   │       ├── contact.html
+│   │       └── submit-page.html
+│   └── day-11/                 # CSS specificity and the cascade
 │       ├── index.html
-│       ├── css/
-│       │   └── style.css
-│       ├── images/
-│       │   ├── favi.png
-│       │   └── profile.jpg
-│       ├── media/
-│       │   ├── intro-audio.mp3
-│       │   └── intro-script.txt
-│       └── pages/
-│           ├── education.html
-│           ├── contact.html
-│           └── submit-page.html
+│       └── style.css
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -94,6 +97,7 @@ TSAcad-Frontend-Development/
 | [Day 7](30-day-challenge/day-07/index.html) | Semantic Page Layout | A favicon with `<link rel="icon">`, `description` and `author` meta tags, `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, and `<footer>`, in-page navigation to section `id`s, a logical heading order (`<h1>` to `<h3>`), and inspecting the page structure with browser DevTools |
 | [Day 9](30-day-challenge/day-09/cv-website/index.html) | CV Website | Bringing everything together in a multi-page CV: shared header and footer navigation with `aria-current`, a bio, profile photo in a `<figure>`, nested skills lists, ordered goals, an audio intro, an education table, a list of achievements, a contact form that sends to a thank-you page, and contact details in `<address>` |
 | [Day 10](30-day-challenge/day-10/index.html) | Introduction to CSS | Linking one external stylesheet (`<link rel="stylesheet">`) to every page with relative paths (`css/style.css` and `../css/style.css`), element selectors (`body`, `p`, `table`), grouping selectors (`h1, h2, h3`), a class selector (`.card`), an ID selector (`#main-title`), a descendant selector (`nav a`), the `color`, `background-color`, `text-transform`, `text-decoration`, `border`, `padding`, and `border-collapse` properties, and checking which rules apply in the DevTools Styles panel |
+| [Day 11](30-day-challenge/day-11/index.html) | CSS Specificity and the Cascade | Targeting one `<h1>` with an ID (`#title`), a class (`.heading`), and an element selector (`h1`) to see which colour wins, specificity scores (inline `1,0,0,0`, ID `0,1,0,0`, class `0,0,1,0`, element `0,0,0,1`), source order deciding between two rules of equal specificity, inheritance of `color` and `font-family` from `body` (while its `border` is not inherited), and spotting overridden rules (crossed out) in the DevTools Styles panel |
 
 #### 30-Day Challenge Screenshots
 
@@ -168,6 +172,20 @@ The Day 9 CV website, now styled with a single external stylesheet shared by all
 The page with the `p` rule from `style.css` shown in the DevTools Styles panel:
 
 ![Day 10 CV website styled with CSS](30-day-challenge/day-10/day-10-screenshot.png)
+
+**Day 11: CSS Specificity and the Cascade**
+
+A "Who wins?" experiment: four rules try to colour the same `<h1 id="title" class="heading">`:
+
+- `#title { color: red; }` wins, because an ID selector has the highest specificity here
+- The two `.heading` rules (green, then blue) lose to the ID; between them, the later blue rule would win on source order
+- `h1 { color: blue; }` has the lowest specificity and loses to all of them
+- The `<h2>` and `<p>` have no rules of their own, so they inherit the brown text and Times New Roman font from `body`
+- `body` also has a `2px solid brown` border, but `border` is not an inherited property, so it is drawn only around the page body and not around each element inside it
+
+The DevTools Styles panel shows `#title` applied and the other `color` rules crossed out:
+
+![Day 11 specificity in DevTools](30-day-challenge/day-11/day-11-screenshot.png)
 
 ### Practice Exercises
 
@@ -314,6 +332,7 @@ How I built it:
 - [x] HTML forms (`<form>`, `<fieldset>`, `<legend>`, `<label>`, input types, `<select>`, `<textarea>`, `required`)
 - [x] Inspecting page structure and styles with browser DevTools
 - [x] CSS basics (external stylesheet, element, class, ID, grouping, and descendant selectors, colours, text, and table borders)
+- [x] CSS specificity, the cascade, and inheritance
 - [ ] CSS layout (box model, Flexbox, Grid)
 - [ ] Responsive design
 - [ ] JavaScript
