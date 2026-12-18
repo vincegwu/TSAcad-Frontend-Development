@@ -1,0 +1,25 @@
+#title{   color: red;}
+
+.heading{
+    color: green;
+}
+
+.heading{
+    color: blue; 
+}
+
+h1{
+    color: blue;
+}
+
+body{
+    color: brown; font-family: 'Times New Roman', Times, serif; border: 0cap;
+}
+
+/* 
+Inline style (1,0,0,0)
+ID (0,1,0,0)
+class (0,0,1,0)
+element (0,0,0,1)
+*/
+
