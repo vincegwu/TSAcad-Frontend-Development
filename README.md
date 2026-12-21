@@ -75,9 +75,13 @@ TSAcad-Frontend-Development/
 │   │       ├── education.html
 │   │       ├── contact.html
 │   │       └── submit-page.html
-│   └── day-13/                 # Profile card (box model and display)
+│   ├── day-13/                 # Profile card (box model and display)
+│   │   ├── index.html
+│   │   └── style.css
+│   └── day-14/                 # CSS positioning (sticky navbar, fixed button)
 │       ├── index.html
-│       └── style.css
+│       ├── style.css
+│       └── day-14-screenshot.png
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -118,6 +122,7 @@ TSAcad-Frontend-Development/
 | [Day 11](30-day-challenge/day-11/index.html) | CSS Specificity and the Cascade | Targeting one `<h1>` with an ID (`#title`), a class (`.heading`), and an element selector (`h1`) to see which colour wins, specificity scores (inline `1,0,0,0`, ID `0,1,0,0`, class `0,0,1,0`, element `0,0,0,1`), source order deciding between two rules of equal specificity, inheritance of `color` and `font-family` from `body` (while its `border` is not inherited), and spotting overridden rules (crossed out) in the DevTools Styles panel |
 | [Day 12](30-day-challenge/day-12/index.html) | Colours, Fonts, and Backgrounds | Colour formats (named, hex, `rgb()`, and `hsl()`), loading the Roboto font from Google Fonts with `<link rel="preconnect">` and setting `font-family`, `font-weight`, `font-size`, and `line-height`, setting text colour once on `body` and letting it inherit, a full-cover `background-image` with `background-size: cover` and `background-position: center`, checking text contrast against WCAG AA (4.5:1) and AAA (7:1) with the WebAIM Contrast Checker, a working "Back to top" link with `id="top"`, and resizing a large image so the page loads faster |
 | [Day 13](30-day-challenge/day-13/index.html) | The Box Model and Display | Building a profile card, `box-sizing: border-box` on every element with the universal selector (`*`), the parts of the box (`width`, `padding`, `border`, and `margin`), centring a fixed-width block with `margin: 40px auto`, rounded corners with `border-radius`, a round photo with `border-radius: 50%`, `display: block` on an image and `display: inline-block` on links so padding applies, keeping an image inside its card with `max-width: 100%`, and reusing images from another folder with `../day-12/images/` |
+| [Day 14](30-day-challenge/day-14/index.html) | CSS Positioning | The five `position` values (`static`, `relative`, `absolute`, `fixed`, and `sticky`), offsetting with `top`, `right`, `bottom`, and `left`, a navbar that sticks to the top of the page with `position: sticky` and `z-index`, a "Back to top" button pinned to the corner with `position: fixed`, a badge placed inside a card with `position: absolute` inside a `position: relative` parent, styling links directly with `.navbar a` because links do not inherit `color`, `:hover` styles, `width: fit-content`, and a page heading order of one `<h1>` with `<h2>` to `<h4>` below it |
 
 #### 30-Day Challenge Screenshots
 
@@ -234,6 +239,22 @@ A profile card built to practise the CSS box model:
 - My name, a short bio, and three links, with `display: inline-block` so each link's padding takes up space
 
 ![Day 13 profile card](30-day-challenge/day-13/day-13-screenshot.png)
+
+**Day 14: CSS Positioning**
+
+A page of notes on the CSS `position` property, styled to show positioning at work:
+
+- A navy navbar that stays at the top of the screen while scrolling (`position: sticky; top: 0;`), with `z-index: 100` so it sits above the page content
+- White navigation links that turn warm yellow (`#ffd166`) on hover, set with `.navbar a` because links keep their own browser colour instead of inheriting it
+- `width: fit-content` and `padding` so the navbar fits its links instead of a fixed size that made them wrap
+- A navy "Back to top" button with yellow text, fixed to the bottom-right corner (`position: fixed; bottom: 20px; right: 20px;`), that swaps its colours on hover
+- A card and badge (`position: relative` on the card, `position: absolute` on the badge) kept in the stylesheet for practice
+- One `<h1>` for the page, with "Syntax" and "Description" as `<h2>` sections, the navbar before `<main>`, and the "Back to top" link after it
+- `10px` of padding on `body` so the text does not touch the edges of the window
+
+Scrolled down the page, the navbar stays stuck at the top and the "Back to top" button stays in the bottom-right corner:
+
+![Day 14 sticky navbar and fixed back-to-top button](30-day-challenge/day-14/day-14-screenshot.png)
 
 ### Practice Exercises
 
@@ -383,6 +404,7 @@ How I built it:
 - [x] CSS specificity, the cascade, and inheritance
 - [x] CSS colours (named, hex, `rgb()`, `hsl()`), web fonts, background images, and colour contrast
 - [x] CSS box model (`box-sizing`, `padding`, `border`, `margin`) and `display` (`block`, `inline-block`)
+- [x] CSS positioning (`relative`, `absolute`, `fixed`, `sticky`, `z-index`)
 - [ ] CSS layout (Flexbox, Grid)
 - [ ] Responsive design
 - [ ] JavaScript
