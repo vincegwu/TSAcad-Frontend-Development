@@ -60,21 +60,24 @@ TSAcad-Frontend-Development/
 │   ├── day-11/                 # CSS specificity and the cascade
 │   │   ├── index.html
 │   │   └── style.css
-│   └── day-12/                 # CV website with colours, Google Fonts, and a background image
+│   ├── day-12/                 # CV website with colours, Google Fonts, and a background image
+│   │   ├── index.html
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   ├── images/
+│   │   │   ├── favi.png
+│   │   │   ├── hero.jpg
+│   │   │   └── profile.jpg
+│   │   ├── media/
+│   │   │   ├── intro-audio.mp3
+│   │   │   └── intro-script.txt
+│   │   └── pages/
+│   │       ├── education.html
+│   │       ├── contact.html
+│   │       └── submit-page.html
+│   └── day-13/                 # Profile card (box model and display)
 │       ├── index.html
-│       ├── css/
-│       │   └── style.css
-│       ├── images/
-│       │   ├── favi.png
-│       │   ├── hero.jpg
-│       │   └── profile.jpg
-│       ├── media/
-│       │   ├── intro-audio.mp3
-│       │   └── intro-script.txt
-│       └── pages/
-│           ├── education.html
-│           ├── contact.html
-│           └── submit-page.html
+│       └── style.css
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -114,6 +117,7 @@ TSAcad-Frontend-Development/
 | [Day 10](30-day-challenge/day-10/index.html) | Introduction to CSS | Linking one external stylesheet (`<link rel="stylesheet">`) to every page with relative paths (`css/style.css` and `../css/style.css`), element selectors (`body`, `p`, `table`), grouping selectors (`h1, h2, h3`), a class selector (`.card`), an ID selector (`#main-title`), a descendant selector (`nav a`), the `color`, `background-color`, `text-transform`, `text-decoration`, `border`, `padding`, and `border-collapse` properties, and checking which rules apply in the DevTools Styles panel |
 | [Day 11](30-day-challenge/day-11/index.html) | CSS Specificity and the Cascade | Targeting one `<h1>` with an ID (`#title`), a class (`.heading`), and an element selector (`h1`) to see which colour wins, specificity scores (inline `1,0,0,0`, ID `0,1,0,0`, class `0,0,1,0`, element `0,0,0,1`), source order deciding between two rules of equal specificity, inheritance of `color` and `font-family` from `body` (while its `border` is not inherited), and spotting overridden rules (crossed out) in the DevTools Styles panel |
 | [Day 12](30-day-challenge/day-12/index.html) | Colours, Fonts, and Backgrounds | Colour formats (named, hex, `rgb()`, and `hsl()`), loading the Roboto font from Google Fonts with `<link rel="preconnect">` and setting `font-family`, `font-weight`, `font-size`, and `line-height`, setting text colour once on `body` and letting it inherit, a full-cover `background-image` with `background-size: cover` and `background-position: center`, checking text contrast against WCAG AA (4.5:1) and AAA (7:1) with the WebAIM Contrast Checker, a working "Back to top" link with `id="top"`, and resizing a large image so the page loads faster |
+| [Day 13](30-day-challenge/day-13/index.html) | The Box Model and Display | Building a profile card, `box-sizing: border-box` on every element with the universal selector (`*`), the parts of the box (`width`, `padding`, `border`, and `margin`), centring a fixed-width block with `margin: 40px auto`, rounded corners with `border-radius`, a round photo with `border-radius: 50%`, `display: block` on an image and `display: inline-block` on links so padding applies, keeping an image inside its card with `max-width: 100%`, and reusing images from another folder with `../day-12/images/` |
 
 #### 30-Day Challenge Screenshots
 
@@ -218,6 +222,18 @@ The CV website restyled with new colours, a Google Font, and a background image:
 | Home | Skills | Education |
 |------|--------|-----------|
 | ![Day 12 home page](30-day-challenge/day-12/day-12-screenshot.png) | ![Day 12 skills list](30-day-challenge/day-12/day-12-screenshot1.png) | ![Day 12 education page with background image](30-day-challenge/day-12/day-12-screenshot2.png) |
+
+**Day 13: The Box Model and Display**
+
+A profile card built to practise the CSS box model:
+
+- `box-sizing: border-box` on every element, so `padding` and `border` fit inside the `width` instead of adding to it
+- A 320px white card with `24px` of padding, a light blue `1px` border, and `12px` rounded corners
+- `margin: 40px auto` to space the card from the top of the page and centre it horizontally
+- A profile photo in a `<figure>`, sized square with `width="190" height="190"` to fit the space the figure leaves, made round with `border-radius: 50%`, and kept inside the card with `max-width: 100%`
+- My name, a short bio, and three links, with `display: inline-block` so each link's padding takes up space
+
+![Day 13 profile card](30-day-challenge/day-13/day-13-screenshot.png)
 
 ### Practice Exercises
 
@@ -366,7 +382,8 @@ How I built it:
 - [x] CSS basics (external stylesheet, element, class, ID, grouping, and descendant selectors, colours, text, and table borders)
 - [x] CSS specificity, the cascade, and inheritance
 - [x] CSS colours (named, hex, `rgb()`, `hsl()`), web fonts, background images, and colour contrast
-- [ ] CSS layout (box model, Flexbox, Grid)
+- [x] CSS box model (`box-sizing`, `padding`, `border`, `margin`) and `display` (`block`, `inline-block`)
+- [ ] CSS layout (Flexbox, Grid)
 - [ ] Responsive design
 - [ ] JavaScript
 - [ ] Frontend frameworks
