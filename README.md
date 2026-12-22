@@ -82,10 +82,22 @@ TSAcad-Frontend-Development/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   └── day-14-screenshot.png
-│   └── day-15/                 # Flexbox (navbar, centred hero, service cards)
+│   ├── day-15/                 # Flexbox (navbar, centred hero, service cards)
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── day-15-screenshot.png
+│   └── day-16/                 # CSS Grid (responsive wildlife gallery and page layout)
 │       ├── index.html
 │       ├── style.css
-│       └── day-15-screenshot.png
+│       ├── day-16-screenshot.png
+│       ├── day-16-screenshot1.png
+│       └── images/
+│           ├── baboons-antelopes.jpg
+│           ├── deer.jpg
+│           ├── herd of wildebeests.jpg
+│           ├── lion.jpg
+│           ├── saddle-billed stork and a deer.jpg
+│           └── waterbuck grazing.jpg
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -128,6 +140,7 @@ TSAcad-Frontend-Development/
 | [Day 13](30-day-challenge/day-13/index.html) | The Box Model and Display | Building a profile card, `box-sizing: border-box` on every element with the universal selector (`*`), the parts of the box (`width`, `padding`, `border`, and `margin`), centring a fixed-width block with `margin: 40px auto`, rounded corners with `border-radius`, a round photo with `border-radius: 50%`, `display: block` on an image and `display: inline-block` on links so padding applies, keeping an image inside its card with `max-width: 100%`, and reusing images from another folder with `../day-12/images/` |
 | [Day 14](30-day-challenge/day-14/index.html) | CSS Positioning | The five `position` values (`static`, `relative`, `absolute`, `fixed`, and `sticky`), offsetting with `top`, `right`, `bottom`, and `left`, a navbar that sticks to the top of the page with `position: sticky` and `z-index`, a "Back to top" button pinned to the corner with `position: fixed`, a badge placed inside a card with `position: absolute` inside a `position: relative` parent, styling links directly with `.navbar a` because links do not inherit `color`, `:hover` styles, `width: fit-content`, and a page heading order of one `<h1>` with `<h2>` to `<h4>` below it |
 | [Day 15](30-day-challenge/day-15/index.html) | Flexbox | A navbar with the logo and links pushed to opposite ends using `display: flex` and `justify-content: space-between`, links spaced with `gap`, a hero heading centred both ways with `justify-content: center`, `align-items: center`, and `min-height: 60vh`, service cards that wrap onto new rows with `flex-wrap: wrap` and `flex: 1 1 250px`, removing the default `<ul>` margin and padding, adding space once on a container instead of on every child, and `<header>` and `<main>` for page structure |
+| [Day 16](30-day-challenge/day-16/index.html) | CSS Grid | A photo gallery that sets its own number of columns with `repeat(auto-fit, minmax(220px, 1fr))`, equal row heights with `grid-auto-rows`, images that fill their cells with `object-fit: cover`, a featured photo that spans two columns and two rows (`span 2`), filling gaps with `grid-auto-flow: dense`, a page layout drawn with `grid-template-areas` and `grid-area` for the header, main, aside, and footer, a mobile-first layout that moves the aside beside the gallery with a `min-width: 768px` media query, working out breakpoints from the width the gallery really gets, and testing screen widths in the DevTools device toolbar |
 
 #### 30-Day Challenge Screenshots
 
@@ -275,6 +288,26 @@ A simple landing page laid out with CSS Flexbox:
 The logo and links at opposite ends of the navbar, the heading centred in the hero, and the three service cards sharing one row:
 
 ![Day 15 flexbox navbar, hero, and service cards](30-day-challenge/day-15/day-15-screenshot.png)
+
+**Day 16: CSS Grid**
+
+A wildlife photo gallery inside a full page layout, both built with CSS Grid:
+
+- Six wildlife photos in a `.gallery` grid with `repeat(auto-fit, minmax(220px, 1fr))`, so the browser fits as many 220px-or-wider columns as the space allows, with no media queries needed for the gallery itself
+- Every row `250px` tall with `grid-auto-rows`, and each photo set to `width: 100%; height: 100%; object-fit: cover;` so it fills its cell without stretching
+- One featured photo at 2 columns × 2 rows with `grid-column: span 2` and `grid-row: span 2`, and `grid-auto-flow: dense` so smaller photos move up to fill the gaps it leaves
+- The page laid out on `body` with `grid-template-areas`, naming each part with `grid-area` (`header`, `main`, `aside`, `footer`)
+- Mobile first: one stacked column by default, then a `min-width: 768px` media query that puts a `250px` aside beside the gallery
+- The featured photo only spans from `975px`, the width where the gallery has room for three columns. At smaller widths it either made the page scroll sideways (a 2-column photo in a 1-column gallery) or left an empty cell (9 cells in 2 columns)
+- `min-height: 100vh` with `grid-template-rows: auto 1fr auto` so the footer stays at the bottom of the screen
+- The Roboto font from Google Fonts, with `sans-serif` as a fallback
+- Checked at 375px, 650px, 768px, and 1200px in the DevTools device toolbar, using the grid overlay badge to see the columns and areas
+
+On a wide screen, the gallery has three columns with the featured photo spanning two of them, and the aside sits beside it:
+
+| Top of the page | Scrolled down |
+|-----------------|---------------|
+| ![Day 16 header, gallery, and aside](30-day-challenge/day-16/day-16-screenshot.png) | ![Day 16 featured photo, gallery, and footer](30-day-challenge/day-16/day-16-screenshot1.png) |
 
 ### Practice Exercises
 
@@ -426,8 +459,8 @@ How I built it:
 - [x] CSS box model (`box-sizing`, `padding`, `border`, `margin`) and `display` (`block`, `inline-block`)
 - [x] CSS positioning (`relative`, `absolute`, `fixed`, `sticky`, `z-index`)
 - [x] CSS Flexbox (`justify-content`, `align-items`, `gap`, `flex-wrap`, `flex`)
-- [ ] CSS Grid
-- [ ] Responsive design
+- [x] CSS Grid (`grid-template-columns`, `repeat()`, `minmax()`, `auto-fit`, `span`, `grid-template-areas`)
+- [x] Responsive design (mobile-first media queries, `auto-fit` grids, choosing breakpoints, testing in the DevTools device toolbar)
 - [ ] JavaScript
 - [ ] Frontend frameworks
 
