@@ -78,10 +78,14 @@ TSAcad-Frontend-Development/
 │   ├── day-13/                 # Profile card (box model and display)
 │   │   ├── index.html
 │   │   └── style.css
-│   └── day-14/                 # CSS positioning (sticky navbar, fixed button)
+│   ├── day-14/                 # CSS positioning (sticky navbar, fixed button)
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── day-14-screenshot.png
+│   └── day-15/                 # Flexbox (navbar, centred hero, service cards)
 │       ├── index.html
 │       ├── style.css
-│       └── day-14-screenshot.png
+│       └── day-15-screenshot.png
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -123,6 +127,7 @@ TSAcad-Frontend-Development/
 | [Day 12](30-day-challenge/day-12/index.html) | Colours, Fonts, and Backgrounds | Colour formats (named, hex, `rgb()`, and `hsl()`), loading the Roboto font from Google Fonts with `<link rel="preconnect">` and setting `font-family`, `font-weight`, `font-size`, and `line-height`, setting text colour once on `body` and letting it inherit, a full-cover `background-image` with `background-size: cover` and `background-position: center`, checking text contrast against WCAG AA (4.5:1) and AAA (7:1) with the WebAIM Contrast Checker, a working "Back to top" link with `id="top"`, and resizing a large image so the page loads faster |
 | [Day 13](30-day-challenge/day-13/index.html) | The Box Model and Display | Building a profile card, `box-sizing: border-box` on every element with the universal selector (`*`), the parts of the box (`width`, `padding`, `border`, and `margin`), centring a fixed-width block with `margin: 40px auto`, rounded corners with `border-radius`, a round photo with `border-radius: 50%`, `display: block` on an image and `display: inline-block` on links so padding applies, keeping an image inside its card with `max-width: 100%`, and reusing images from another folder with `../day-12/images/` |
 | [Day 14](30-day-challenge/day-14/index.html) | CSS Positioning | The five `position` values (`static`, `relative`, `absolute`, `fixed`, and `sticky`), offsetting with `top`, `right`, `bottom`, and `left`, a navbar that sticks to the top of the page with `position: sticky` and `z-index`, a "Back to top" button pinned to the corner with `position: fixed`, a badge placed inside a card with `position: absolute` inside a `position: relative` parent, styling links directly with `.navbar a` because links do not inherit `color`, `:hover` styles, `width: fit-content`, and a page heading order of one `<h1>` with `<h2>` to `<h4>` below it |
+| [Day 15](30-day-challenge/day-15/index.html) | Flexbox | A navbar with the logo and links pushed to opposite ends using `display: flex` and `justify-content: space-between`, links spaced with `gap`, a hero heading centred both ways with `justify-content: center`, `align-items: center`, and `min-height: 60vh`, service cards that wrap onto new rows with `flex-wrap: wrap` and `flex: 1 1 250px`, removing the default `<ul>` margin and padding, adding space once on a container instead of on every child, and `<header>` and `<main>` for page structure |
 
 #### 30-Day Challenge Screenshots
 
@@ -255,6 +260,21 @@ A page of notes on the CSS `position` property, styled to show positioning at wo
 Scrolled down the page, the navbar stays stuck at the top and the "Back to top" button stays in the bottom-right corner:
 
 ![Day 14 sticky navbar and fixed back-to-top button](30-day-challenge/day-14/day-14-screenshot.png)
+
+**Day 15: Flexbox**
+
+A simple landing page laid out with CSS Flexbox:
+
+- A `<header>` navbar with the logo on the left and the links on the right (`display: flex; justify-content: space-between; align-items: center;`), with `20px` of `padding-right` so "Contact" does not touch the edge
+- Links spaced with `gap: 20px`, and the browser's default `<ul>` margin and padding set to `0`
+- Blue navigation links with no underline, set with `.navbar a`
+- A light teal (`#e0f2f1`) hero with rounded corners, its `<h1>` centred both ways with `justify-content: center` and `align-items: center` inside a `min-height: 60vh` container
+- Three service cards (Web Design, Photography, Tutoring) in white text on blue, each with `flex: 1 1 250px` so they share the row and wrap onto new rows on narrow screens with `flex-wrap: wrap`
+- `margin-top` on the `.services` container rather than on each card, so wrapped rows stay `20px` apart instead of `40px`
+
+The logo and links at opposite ends of the navbar, the heading centred in the hero, and the three service cards sharing one row:
+
+![Day 15 flexbox navbar, hero, and service cards](30-day-challenge/day-15/day-15-screenshot.png)
 
 ### Practice Exercises
 
@@ -405,7 +425,8 @@ How I built it:
 - [x] CSS colours (named, hex, `rgb()`, `hsl()`), web fonts, background images, and colour contrast
 - [x] CSS box model (`box-sizing`, `padding`, `border`, `margin`) and `display` (`block`, `inline-block`)
 - [x] CSS positioning (`relative`, `absolute`, `fixed`, `sticky`, `z-index`)
-- [ ] CSS layout (Flexbox, Grid)
+- [x] CSS Flexbox (`justify-content`, `align-items`, `gap`, `flex-wrap`, `flex`)
+- [ ] CSS Grid
 - [ ] Responsive design
 - [ ] JavaScript
 - [ ] Frontend frameworks
