@@ -86,18 +86,30 @@ TSAcad-Frontend-Development/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   └── day-15-screenshot.png
-│   └── day-16/                 # CSS Grid (responsive wildlife gallery and page layout)
+│   ├── day-16/                 # CSS Grid (responsive wildlife gallery and page layout)
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   ├── day-16-screenshot.png
+│   │   ├── day-16-screenshot1.png
+│   │   └── images/
+│   │       ├── baboons-antelopes.jpg
+│   │       ├── deer.jpg
+│   │       ├── herd-of-wildebeests.jpg
+│   │       ├── lion.jpg
+│   │       ├── saddle-billed-stork-and-a-deer.jpg
+│   │       └── waterbuck-grazing.jpg
+│   └── day-17/                 # Responsive design (media queries for phone, tablet, and desktop)
 │       ├── index.html
 │       ├── style.css
-│       ├── day-16-screenshot.png
-│       ├── day-16-screenshot1.png
 │       └── images/
 │           ├── baboons-antelopes.jpg
 │           ├── deer.jpg
-│           ├── herd of wildebeests.jpg
-│           ├── lion.jpg
-│           ├── saddle-billed stork and a deer.jpg
-│           └── waterbuck grazing.jpg
+│           ├── herd-of-wildebeests.jpg
+│           ├── saddle-billed-stork-and-a-deer.jpg
+│           ├── tiger.jpg
+│           ├── waterbuck-grazing.jpg
+│           ├── day-17-screenshot-desktop.png
+│           └── day-17-screenshot-phone.png
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -141,6 +153,7 @@ TSAcad-Frontend-Development/
 | [Day 14](30-day-challenge/day-14/index.html) | CSS Positioning | The five `position` values (`static`, `relative`, `absolute`, `fixed`, and `sticky`), offsetting with `top`, `right`, `bottom`, and `left`, a navbar that sticks to the top of the page with `position: sticky` and `z-index`, a "Back to top" button pinned to the corner with `position: fixed`, a badge placed inside a card with `position: absolute` inside a `position: relative` parent, styling links directly with `.navbar a` because links do not inherit `color`, `:hover` styles, `width: fit-content`, and a page heading order of one `<h1>` with `<h2>` to `<h4>` below it |
 | [Day 15](30-day-challenge/day-15/index.html) | Flexbox | A navbar with the logo and links pushed to opposite ends using `display: flex` and `justify-content: space-between`, links spaced with `gap`, a hero heading centred both ways with `justify-content: center`, `align-items: center`, and `min-height: 60vh`, service cards that wrap onto new rows with `flex-wrap: wrap` and `flex: 1 1 250px`, removing the default `<ul>` margin and padding, adding space once on a container instead of on every child, and `<header>` and `<main>` for page structure |
 | [Day 16](30-day-challenge/day-16/index.html) | CSS Grid | A photo gallery that sets its own number of columns with `repeat(auto-fit, minmax(220px, 1fr))`, equal row heights with `grid-auto-rows`, images that fill their cells with `object-fit: cover`, a featured photo that spans two columns and two rows (`span 2`), filling gaps with `grid-auto-flow: dense`, a page layout drawn with `grid-template-areas` and `grid-area` for the header, main, aside, and footer, a mobile-first layout that moves the aside beside the gallery with a `min-width: 768px` media query, working out breakpoints from the width the gallery really gets, and testing screen widths in the DevTools device toolbar |
+| [Day 17](30-day-challenge/day-17/index.html) | Responsive Design | Mobile-first base styles with two `min-width` breakpoints (`768px` for tablet and `1024px` for desktop), a navbar that stacks its links in a column on phones and lines them up in a row from tablet up (`flex-direction`), a gallery that goes from `auto-fit` columns to 2 columns on tablet and 3 on desktop, putting base rules before media queries so source order does not undo them, centring text with `text-align` on the element that needs it, removing link underlines on the `<a>` itself, and resetting the default `body` margin |
 
 #### 30-Day Challenge Screenshots
 
@@ -309,6 +322,23 @@ On a wide screen, the gallery has three columns with the featured photo spanning
 |-----------------|---------------|
 | ![Day 16 header, gallery, and aside](30-day-challenge/day-16/day-16-screenshot.png) | ![Day 16 featured photo, gallery, and footer](30-day-challenge/day-16/day-16-screenshot1.png) |
 
+**Day 17: Responsive Design**
+
+The Day 16 wildlife gallery, now with a navigation bar and a separate layout for phones, tablets, and desktops:
+
+- **Phone (below 768px):** one stacked column (header, gallery, aside, footer), the navigation links stacked in a column, and the gallery fitting as many `220px`-or-wider columns as the screen allows
+- **Tablet (`min-width: 768px`):** the header and footer across the full width with a `250px` aside beside the gallery, the navigation links in a row with `flex-direction: row`, and the gallery set to 2 columns
+- **Desktop (`min-width: 1024px`):** the gallery set to 3 columns, with the featured photo spanning 2 columns and 2 rows
+- A `<nav class="navbar">` with an `aria-label`, links without underlines (`.navbar a`), and the default `<ul>` margin, padding, and bullets removed
+- The base `.gallery` rule moved above the media queries, because a later rule with the same specificity overrides one inside an earlier media query
+- `text-align: center` on the `<h1>` only, so the title is centred while the links stay on the left
+- `margin: 0` on `body` so the coloured header and footer reach the edges of the window, and `padding` on `main` so the photos do not touch them
+- The copyright line in `<small>` inside the `<footer>`
+
+| Desktop | Phone |
+|---------|-------|
+| ![Day 17 desktop layout with the aside beside a 3-column gallery](30-day-challenge/day-17/images/day-17-screenshot-desktop.png) | ![Day 17 phone layout with stacked links and a single-column gallery](30-day-challenge/day-17/images/day-17-screenshot-phone.png) |
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -460,7 +490,7 @@ How I built it:
 - [x] CSS positioning (`relative`, `absolute`, `fixed`, `sticky`, `z-index`)
 - [x] CSS Flexbox (`justify-content`, `align-items`, `gap`, `flex-wrap`, `flex`)
 - [x] CSS Grid (`grid-template-columns`, `repeat()`, `minmax()`, `auto-fit`, `span`, `grid-template-areas`)
-- [x] Responsive design (mobile-first media queries, `auto-fit` grids, choosing breakpoints, testing in the DevTools device toolbar)
+- [x] Responsive design (mobile-first media queries, phone, tablet, and desktop breakpoints, responsive navigation, `auto-fit` grids, testing in the DevTools device toolbar)
 - [ ] JavaScript
 - [ ] Frontend frameworks
 
