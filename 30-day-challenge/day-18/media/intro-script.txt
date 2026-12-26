@@ -1,0 +1,11 @@
+Audio Intro Script (about 40 seconds)
+
+Hello, and welcome to my CV.
+
+My name is Egwu Vincent Oko. I'm a Cloud and DevOps Engineer, and I'm currently training in frontend development at TS Academy.
+
+Why frontend? Because understanding the whole application lifecycle makes me better at what I do. It helps me troubleshoot faster, build smarter pipelines, and work more closely with development teams.
+
+So far, I've built websites using HTML: a recipe site, a student registration form, and a product catalogue. Next up are CSS, JavaScript, and React, and my goal is to bring it all together in a cloud operations dashboard.
+
+Take a look around. You'll find my education and contact details here. Thanks for stopping by, and I'd love to hear from you.
