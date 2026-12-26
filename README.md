@@ -108,18 +108,40 @@ TSAcad-Frontend-Development/
 │   │       ├── lion.jpg
 │   │       ├── saddle-billed-stork-and-a-deer.jpg
 │   │       └── waterbuck-grazing.jpg
-│   └── day-17/                 # Responsive design (media queries for phone, tablet, and desktop)
+│   ├── day-17/                 # Responsive design (media queries for phone, tablet, and desktop)
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── images/
+│   │       ├── baboons-antelopes.jpg
+│   │       ├── deer.jpg
+│   │       ├── herd-of-wildebeests.jpg
+│   │       ├── saddle-billed-stork-and-a-deer.jpg
+│   │       ├── tiger.jpg
+│   │       ├── waterbuck-grazing.jpg
+│   │       ├── day-17-screenshot-desktop.png
+│   │       └── day-17-screenshot-phone.png
+│   └── day-18/                 # CV website with CSS variables, hover states, and transitions
 │       ├── index.html
-│       ├── style.css
-│       └── images/
-│           ├── baboons-antelopes.jpg
-│           ├── deer.jpg
-│           ├── herd-of-wildebeests.jpg
-│           ├── saddle-billed-stork-and-a-deer.jpg
-│           ├── tiger.jpg
-│           ├── waterbuck-grazing.jpg
-│           ├── day-17-screenshot-desktop.png
-│           └── day-17-screenshot-phone.png
+│       ├── day-18-screenshot.png
+│       ├── css/
+│       │   └── style.css
+│       ├── images/
+│       │   ├── BeSA-cert.png
+│       │   ├── DigitalWitch-cert.png
+│       │   ├── DMI-cert.png
+│       │   ├── favi.png
+│       │   ├── gccpcse.jpg
+│       │   ├── hero.jpg
+│       │   ├── KCNA_badge.png
+│       │   ├── profile.jpg
+│       │   └── TSAcademy-cert.png
+│       ├── media/
+│       │   ├── intro-audio.mp3
+│       │   └── intro-script.txt
+│       └── pages/
+│           ├── education.html
+│           ├── contact.html
+│           └── submit-page.html
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -164,6 +186,7 @@ TSAcad-Frontend-Development/
 | [Day 15](30-day-challenge/day-15/index.html) | Flexbox | A navbar with the logo and links pushed to opposite ends using `display: flex` and `justify-content: space-between`, links spaced with `gap`, a hero heading centred both ways with `justify-content: center`, `align-items: center`, and `min-height: 60vh`, service cards that wrap onto new rows with `flex-wrap: wrap` and `flex: 1 1 250px`, removing the default `<ul>` margin and padding, adding space once on a container instead of on every child, and `<header>` and `<main>` for page structure |
 | [Day 16](30-day-challenge/day-16/index.html) | CSS Grid | A photo gallery that sets its own number of columns with `repeat(auto-fit, minmax(220px, 1fr))`, equal row heights with `grid-auto-rows`, images that fill their cells with `object-fit: cover`, a featured photo that spans two columns and two rows (`span 2`), filling gaps with `grid-auto-flow: dense`, a page layout drawn with `grid-template-areas` and `grid-area` for the header, main, aside, and footer, a mobile-first layout that moves the aside beside the gallery with a `min-width: 768px` media query, working out breakpoints from the width the gallery really gets, and testing screen widths in the DevTools device toolbar |
 | [Day 17](30-day-challenge/day-17/index.html) | Responsive Design | Mobile-first base styles with two `min-width` breakpoints (`768px` for tablet and `1024px` for desktop), a navbar that stacks its links in a column on phones and lines them up in a row from tablet up (`flex-direction`), a gallery that goes from `auto-fit` columns to 2 columns on tablet and 3 on desktop, putting base rules before media queries so source order does not undo them, centring text with `text-align` on the element that needs it, removing link underlines on the `<a>` itself, and resetting the default `body` margin |
+| [Day 18](30-day-challenge/day-18/index.html) | CSS Variables, Hover, and Transitions | Defining colours once as custom properties in `:root` (`--primary`, `--accent`, `--navy`) and reusing them with `var()`, `:hover` and `:focus-visible` states on buttons, smooth colour changes with `transition` (one declaration listing every property, separated by commas, each with a unit such as `0.3s`), lifting a button with `transform: translateY(-2px)`, resetting the browser's default button styles with `border: none`, `font: inherit`, and `cursor: pointer`, and finding invalid declarations (crossed out with a warning icon) in the DevTools Styles panel |
 
 #### 30-Day Challenge Screenshots
 
@@ -367,6 +390,21 @@ The Day 16 wildlife gallery, now with a navigation bar and a separate layout for
 |---------|-------|
 | ![Day 17 desktop layout with the aside beside a 3-column gallery](30-day-challenge/day-17/images/day-17-screenshot-desktop.png) | ![Day 17 phone layout with stacked links and a single-column gallery](30-day-challenge/day-17/images/day-17-screenshot-phone.png) |
 
+**Day 18: CSS Variables, Hover, and Transitions**
+
+The Day 12 CV website, with its colours moved into CSS variables and interactive styles added to the buttons:
+
+- Three colours defined once in `:root` (`--primary: #1758b7`, `--accent: #ffd52e`, and `--navy: #0b2a6b`) and used with `var()` in the navbar, the form buttons, and the "Back to top" button, so changing a colour takes one edit
+- Blue `.btn` buttons on the Contact page that fade to navy over `0.3s` and lift `2px` with `transform: translateY(-2px)` on hover
+- A yellow outline on the buttons with `:focus-visible`, so keyboard users can see which button is selected
+- The browser's default button border and font removed with `border: none` and `font: inherit`, so the buttons use Roboto, plus `cursor: pointer` to show a hand on hover
+- A navy "Back to top" button with white text that fades to yellow with navy text and lifts `2px` on hover, with `background-color`, `color`, and `transform` all listed in one `transition`
+- Lessons from fixing the transitions: a duration needs a unit (`0.3s`, not `0.3`), properties in one `transition` must be separated by commas, a second `transition` in the same rule replaces the first instead of adding to it, and `transform` takes a movement such as `translateY()` while timing belongs in `transition`
+
+The Contact page scrolled down, with the blue form buttons, the navbar stuck to the top, and the "Back to top" button in the corner:
+
+![Day 18 contact page with styled buttons](30-day-challenge/day-18/day-18-screenshot.png)
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -519,6 +557,7 @@ How I built it:
 - [x] CSS Flexbox (`justify-content`, `align-items`, `gap`, `flex-wrap`, `flex`)
 - [x] CSS Grid (`grid-template-columns`, `repeat()`, `minmax()`, `auto-fit`, `span`, `grid-template-areas`)
 - [x] Responsive design (mobile-first media queries, phone, tablet, and desktop breakpoints, responsive navigation, `auto-fit` grids, testing in the DevTools device toolbar)
+- [x] CSS variables (custom properties in `:root` with `var()`), hover and focus states, and transitions
 - [ ] JavaScript
 - [ ] Frontend frameworks
 
