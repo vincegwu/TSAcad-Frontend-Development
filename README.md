@@ -60,14 +60,24 @@ TSAcad-Frontend-Development/
 │   ├── day-11/                 # CSS specificity and the cascade
 │   │   ├── index.html
 │   │   └── style.css
-│   ├── day-12/                 # CV website with colours, Google Fonts, and a background image
+│   ├── day-12/                 # CV website with colours, Google Fonts, a background image, a sticky navbar, and a certificate gallery
 │   │   ├── index.html
+│   │   ├── day-12-screenshot.png
+│   │   ├── day-12-screenshot1.png
+│   │   ├── day-12-screenshot2.png
+│   │   ├── day-12-screenshot3.png
 │   │   ├── css/
 │   │   │   └── style.css
 │   │   ├── images/
+│   │   │   ├── BeSA-cert.png
+│   │   │   ├── DigitalWitch-cert.png
+│   │   │   ├── DMI-cert.png
 │   │   │   ├── favi.png
+│   │   │   ├── gccpcse.jpg
 │   │   │   ├── hero.jpg
-│   │   │   └── profile.jpg
+│   │   │   ├── KCNA_badge.png
+│   │   │   ├── profile.jpg
+│   │   │   └── TSAcademy-cert.png
 │   │   ├── media/
 │   │   │   ├── intro-audio.mp3
 │   │   │   └── intro-script.txt
@@ -148,7 +158,7 @@ TSAcad-Frontend-Development/
 | [Day 9](30-day-challenge/day-09/cv-website/index.html) | CV Website | Bringing everything together in a multi-page CV: shared header and footer navigation with `aria-current`, a bio, profile photo in a `<figure>`, nested skills lists, ordered goals, an audio intro, an education table, a list of achievements, a contact form that sends to a thank-you page, and contact details in `<address>` |
 | [Day 10](30-day-challenge/day-10/index.html) | Introduction to CSS | Linking one external stylesheet (`<link rel="stylesheet">`) to every page with relative paths (`css/style.css` and `../css/style.css`), element selectors (`body`, `p`, `table`), grouping selectors (`h1, h2, h3`), a class selector (`.card`), an ID selector (`#main-title`), a descendant selector (`nav a`), the `color`, `background-color`, `text-transform`, `text-decoration`, `border`, `padding`, and `border-collapse` properties, and checking which rules apply in the DevTools Styles panel |
 | [Day 11](30-day-challenge/day-11/index.html) | CSS Specificity and the Cascade | Targeting one `<h1>` with an ID (`#title`), a class (`.heading`), and an element selector (`h1`) to see which colour wins, specificity scores (inline `1,0,0,0`, ID `0,1,0,0`, class `0,0,1,0`, element `0,0,0,1`), source order deciding between two rules of equal specificity, inheritance of `color` and `font-family` from `body` (while its `border` is not inherited), and spotting overridden rules (crossed out) in the DevTools Styles panel |
-| [Day 12](30-day-challenge/day-12/index.html) | Colours, Fonts, and Backgrounds | Colour formats (named, hex, `rgb()`, and `hsl()`), loading the Roboto font from Google Fonts with `<link rel="preconnect">` and setting `font-family`, `font-weight`, `font-size`, and `line-height`, setting text colour once on `body` and letting it inherit, a full-cover `background-image` with `background-size: cover` and `background-position: center`, checking text contrast against WCAG AA (4.5:1) and AAA (7:1) with the WebAIM Contrast Checker, a working "Back to top" link with `id="top"`, and resizing a large image so the page loads faster |
+| [Day 12](30-day-challenge/day-12/index.html) | Colours, Fonts, and Backgrounds | Colour formats (named, hex, `rgb()`, and `hsl()`), loading the Roboto font from Google Fonts with `<link rel="preconnect">` and setting `font-family`, `font-weight`, `font-size`, and `line-height`, setting text colour once on `body` and letting it inherit, a full-cover `background-image` with `background-size: cover` and `background-position: center`, checking text contrast against WCAG AA (4.5:1) and AAA (7:1) with the WebAIM Contrast Checker, a working "Back to top" link with `id="top"`, resizing a large image so the page loads faster, a sticky navbar that works once it sits outside `<header>` (a sticky element can only stick inside its parent), and a certificate gallery built with CSS Grid, `aspect-ratio`, `object-fit: cover`, and a class that switches one image to `object-fit: contain` |
 | [Day 13](30-day-challenge/day-13/index.html) | The Box Model and Display | Building a profile card, `box-sizing: border-box` on every element with the universal selector (`*`), the parts of the box (`width`, `padding`, `border`, and `margin`), centring a fixed-width block with `margin: 40px auto`, rounded corners with `border-radius`, a round photo with `border-radius: 50%`, `display: block` on an image and `display: inline-block` on links so padding applies, keeping an image inside its card with `max-width: 100%`, and reusing images from another folder with `../day-12/images/` |
 | [Day 14](30-day-challenge/day-14/index.html) | CSS Positioning | The five `position` values (`static`, `relative`, `absolute`, `fixed`, and `sticky`), offsetting with `top`, `right`, `bottom`, and `left`, a navbar that sticks to the top of the page with `position: sticky` and `z-index`, a "Back to top" button pinned to the corner with `position: fixed`, a badge placed inside a card with `position: absolute` inside a `position: relative` parent, styling links directly with `.navbar a` because links do not inherit `color`, `:hover` styles, `width: fit-content`, and a page heading order of one `<h1>` with `<h2>` to `<h4>` below it |
 | [Day 15](30-day-challenge/day-15/index.html) | Flexbox | A navbar with the logo and links pushed to opposite ends using `display: flex` and `justify-content: space-between`, links spaced with `gap`, a hero heading centred both ways with `justify-content: center`, `align-items: center`, and `min-height: 60vh`, service cards that wrap onto new rows with `flex-wrap: wrap` and `flex: 1 1 250px`, removing the default `<ul>` margin and padding, adding space once on a container instead of on every child, and `<header>` and `<main>` for page structure |
@@ -249,15 +259,33 @@ The CV website restyled with new colours, a Google Font, and a background image:
 
 - The Roboto font loaded from Google Fonts and used across every page
 - A light grey page background (`hsl(225, 3%, 95%)`) with dark teal text (`#004d4d`) set once on `body` and inherited by everything inside it
-- Deep red navigation links (`#8b1a17`) with no underline
 - A grey `.card` background for the profile section
 - A sunset photo behind the Education section, with white text and deep red table borders
-- Text colours checked with the WebAIM Contrast Checker: the body text and navigation links pass WCAG AAA on the page background
+- Text colours checked with the WebAIM Contrast Checker: the body text passes WCAG AAA on the page background
 - The hero photo resized from 4000 × 5414 to 1600 × 2166 pixels, cutting it from about 1.4 MB to about 150 KB
 
-| Home | Skills | Education |
-|------|--------|-----------|
-| ![Day 12 home page](30-day-challenge/day-12/day-12-screenshot.png) | ![Day 12 skills list](30-day-challenge/day-12/day-12-screenshot1.png) | ![Day 12 education page with background image](30-day-challenge/day-12/day-12-screenshot2.png) |
+Later updates:
+
+- A navy navbar with white links that stays at the top of the screen while scrolling (`position: sticky; top: 0;` with `z-index: 100`) on all four pages. It only started working once I moved it out of `<header>` to sit directly inside `<body>`, because a sticky element can only stick while its parent is still on screen
+- A navy "Back to top" button with yellow text, fixed to the bottom-right corner, that swaps its colours on hover
+- A Certificates section on the home page with six certificates in a `.gallery` grid using `repeat(auto-fit, minmax(220px, 1fr))`, each image loaded with `loading="lazy"`
+- Every certificate box given the same shape as most of the certificates (`aspect-ratio: 1.414 / 1`) with `object-fit: cover`, so the images fill their boxes with little cropping, and a `2px` teal border around each one
+- The square KCNA badge given a `.badge` class with `object-fit: contain` and a white background, so it shows in full instead of losing its top and bottom. `.gallery .badge` uses two classes, so it beats the general `.gallery img` rule
+- The certificate images kept in `day-12/images/` so the folder works on its own
+
+The home page with the navy navbar and the "Back to top" button, and the navbar still stuck to the top of the screen after scrolling down to the skills list:
+
+| Home | Skills (scrolled down) |
+|------|------------------------|
+| ![Day 12 home page with the navy navbar and Back to top button](30-day-challenge/day-12/day-12-screenshot.png) | ![Day 12 skills list with the navbar stuck to the top](30-day-challenge/day-12/day-12-screenshot1.png) |
+
+The Certificates section, with each certificate filling its box and the KCNA badge shown in full on a white background:
+
+![Day 12 certificate gallery](30-day-challenge/day-12/day-12-screenshot3.png)
+
+The Education page with the sunset background image:
+
+![Day 12 education page with background image](30-day-challenge/day-12/day-12-screenshot2.png)
 
 **Day 13: The Box Model and Display**
 
