@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body{
     background-color:  hsl(225, 3%, 95%);
     font-family: "Roboto", sans-serif;
@@ -7,8 +11,28 @@ body{
     color:  #004d4d;
     font-weight: 500;
     font-style: normal;
+    padding: 10px;
+    margin: 10px;
 }
 
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+
+.gallery img{
+    width: 100%;
+    aspect-ratio: 1.414 / 1;
+    object-fit: cover;
+    border: #004d4d solid 2px;
+}
+
+.gallery .badge{
+    object-fit: contain;
+    background-color: #ffffff;
+}
 
 .card{
     background-color: #d8d8d8;
@@ -17,19 +41,33 @@ body{
     text-align: justify;
     letter-spacing: normal;
     font-style: normal;
+    width: 100%;
+    padding: 1%;
+    margin: auto;
 }
 
+.card img {
+    display: block;
+    max-width: 100%;
+}
 
 #main-title{
     text-transform: uppercase;
 }
 
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #0b2a6b;
+    padding: 10px;
+    color: white;
+    width: fit-content;
+}
+
 nav a{
+    color: #ffffff;
     text-decoration: none;
-    color: #8b1a17;
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.6;
 }
 
 table{
@@ -39,11 +77,29 @@ table{
 th, td{
     border: 2px solid #8b1a17;
     padding: 8px;
-} 
+}
 
 .hero{
     background-image: url(../images/hero.jpg);
     background-size: cover;
     background-position: center;
     color: white;
+    padding: 10px;
+    margin: auto;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0b2a6b;      /* same navy as the navbar */
+    color: #ffd166;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.back-to-top:hover{
+    background-color: #ffd166;
+    color: #0b2a6b;
 }
