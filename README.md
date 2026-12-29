@@ -120,28 +120,43 @@ TSAcad-Frontend-Development/
 │   │       ├── waterbuck-grazing.jpg
 │   │       ├── day-17-screenshot-desktop.png
 │   │       └── day-17-screenshot-phone.png
-│   └── day-18/                 # CV website with CSS variables, hover states, and transitions
-│       ├── index.html
-│       ├── day-18-screenshot.png
-│       ├── css/
-│       │   └── style.css
-│       ├── images/
-│       │   ├── BeSA-cert.png
-│       │   ├── DigitalWitch-cert.png
-│       │   ├── DMI-cert.png
-│       │   ├── favi.png
-│       │   ├── gccpcse.jpg
-│       │   ├── hero.jpg
-│       │   ├── KCNA_badge.png
-│       │   ├── profile.jpg
-│       │   └── TSAcademy-cert.png
-│       ├── media/
-│       │   ├── intro-audio.mp3
-│       │   └── intro-script.txt
-│       └── pages/
-│           ├── education.html
-│           ├── contact.html
-│           └── submit-page.html
+│   ├── day-18/                 # CV website with CSS variables, hover states, and transitions
+│   │   ├── index.html
+│   │   ├── day-18-screenshot.png
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   ├── images/
+│   │   │   ├── BeSA-cert.png
+│   │   │   ├── DigitalWitch-cert.png
+│   │   │   ├── DMI-cert.png
+│   │   │   ├── favi.png
+│   │   │   ├── gccpcse.jpg
+│   │   │   ├── hero.jpg
+│   │   │   ├── KCNA_badge.png
+│   │   │   ├── profile.jpg
+│   │   │   └── TSAcademy-cert.png
+│   │   ├── media/
+│   │   │   ├── intro-audio.mp3
+│   │   │   └── intro-script.txt
+│   │   └── pages/
+│   │       ├── education.html
+│   │       ├── contact.html
+│   │       └── submit-page.html
+│   ├── day-19/                 # BerryExcel Technologies: responsive tech startup landing page
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── images/
+│   │       ├── code-on-screen.jpg
+│   │       ├── hero-image.jpg
+│   │       ├── office-workspace.jpg
+│   │       ├── phone-app.jpg
+│   │       ├── server-room.jpg
+│   │       ├── team-meeting.jpg
+│   │       ├── tech-event.jpg
+│   │       ├── day-19-screenshot.png
+│   │       ├── day-19-screenshot1.png
+│   │       └── day-19-screenshot2.png
+│   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
 │   ├── exercise-2/             # Multi-page site with navigation
@@ -187,6 +202,7 @@ TSAcad-Frontend-Development/
 | [Day 16](30-day-challenge/day-16/index.html) | CSS Grid | A photo gallery that sets its own number of columns with `repeat(auto-fit, minmax(220px, 1fr))`, equal row heights with `grid-auto-rows`, images that fill their cells with `object-fit: cover`, a featured photo that spans two columns and two rows (`span 2`), filling gaps with `grid-auto-flow: dense`, a page layout drawn with `grid-template-areas` and `grid-area` for the header, main, aside, and footer, a mobile-first layout that moves the aside beside the gallery with a `min-width: 768px` media query, working out breakpoints from the width the gallery really gets, and testing screen widths in the DevTools device toolbar |
 | [Day 17](30-day-challenge/day-17/index.html) | Responsive Design | Mobile-first base styles with two `min-width` breakpoints (`768px` for tablet and `1024px` for desktop), a navbar that stacks its links in a column on phones and lines them up in a row from tablet up (`flex-direction`), a gallery that goes from `auto-fit` columns to 2 columns on tablet and 3 on desktop, putting base rules before media queries so source order does not undo them, centring text with `text-align` on the element that needs it, removing link underlines on the `<a>` itself, and resetting the default `body` margin |
 | [Day 18](30-day-challenge/day-18/index.html) | CSS Variables, Hover, and Transitions | Defining colours once as custom properties in `:root` (`--primary`, `--accent`, `--navy`) and reusing them with `var()`, `:hover` and `:focus-visible` states on buttons, smooth colour changes with `transition` (one declaration listing every property, separated by commas, each with a unit such as `0.3s`), lifting a button with `transform: translateY(-2px)`, resetting the browser's default button styles with `border: none`, `font: inherit`, and `cursor: pointer`, and finding invalid declarations (crossed out with a warning icon) in the DevTools Styles panel |
+| [Day 19](30-day-challenge/day-19/index.html) | Landing Page Project | Bringing the CSS lessons together in a one-page landing site for a tech startup: CSS variables for colours, fonts, and shadows, a sticky header, a CSS-only hamburger menu (a hidden checkbox, `:checked`, and the `+` and `~` sibling selectors), a Flexbox hero with a floating badge (`position: absolute`), service cards and a photo gallery in CSS Grid (`auto-fit`, `span 2`, `grid-auto-flow: dense`), hover effects with `transform` and `transition`, fluid headings with `clamp()`, `scroll-margin-top` so in-page links land below the sticky header, `@media (hover: none)` for touch screens, hiding decorative emoji with `aria-hidden="true"`, keeping hidden menu links out of the keyboard Tab order with `visibility: hidden`, and setting `width` and `height` on images to stop the layout jumping while they load |
 
 #### 30-Day Challenge Screenshots
 
@@ -405,6 +421,32 @@ The Contact page scrolled down, with the blue form buttons, the navbar stuck to 
 
 ![Day 18 contact page with styled buttons](30-day-challenge/day-18/day-18-screenshot.png)
 
+**Day 19: Landing Page Project**
+
+A responsive one-page landing site for BerryExcel Technologies, a made-up tech startup, built mobile first with HTML and CSS only:
+
+- **Header:** a sticky navbar with the logo, the links, and a "Contact Us" button. On phones the links fold into a hamburger menu built without JavaScript: a hidden checkbox, a `<label>` with three bars that turn into an X with `:checked`, and a dropdown that opens with `.menu-toggle:checked ~ .nav-links`
+- **Hero:** a heading, a short intro, and two buttons beside a photo, stacked on phones and side by side from `768px` with Flexbox, plus a "120+ Projects delivered" badge placed over the photo with `position: absolute`
+- **Services:** six cards in a CSS Grid (`repeat(auto-fit, minmax(250px, 1fr))`, then 3 columns on desktop) that lift on hover with `transform: translateY(-8px)` and change the colour of their top border
+- **Gallery:** six photos in a grid with a featured photo spanning 2 columns and 2 rows, a zoom on hover, and captions that slide up on hover, or always show on touch screens with `@media (hover: none)`
+- **Contact:** an address, email, and phone list beside a form with a `<select>`, `required` fields, purple focus rings, and a pink border on an invalid email (`input[type="email"]:not(:placeholder-shown):invalid`)
+- **Footer:** three columns (about, quick links, social links) on a dark background, with links that slide right on hover
+- Colours, fonts, shadows, the corner radius, and the header height stored once as CSS variables in `:root`
+- Poppins for headings and Roboto for body text from Google Fonts, with heading sizes that scale with the screen using `clamp()`
+- `scroll-behavior: smooth` and `scroll-margin-top: var(--header-height)` so in-page links scroll gently and stop below the sticky header
+
+Fixing the errors taught me:
+
+- Compress photos before using them: the gallery images went from about 15 MB in total to under 120 KB each
+- Give every `<img>` its real `width` and `height`, so the browser saves the right space before the image loads
+- A closed menu hidden with `max-height: 0` can still be reached with the Tab key, so it also needs `visibility: hidden`. Adding `visibility` to the `transition` keeps the closing animation smooth
+- `display: none` hides the checkbox on desktop but does not uncheck it, so the open-menu styles needed an override with the same selector (`.menu-toggle:checked ~ .nav-links`) inside the media query
+- `aria-current="page"` is for the page you are on, not for an in-page link, and decorative emoji need `aria-hidden="true"` so screen readers skip them
+
+| Hero | Services | Contact and footer |
+|------|----------|--------------------|
+| ![Day 19 hero with the sticky navbar and the projects badge](30-day-challenge/day-19/images/day-19-screenshot.png) | ![Day 19 service cards in a 3-column grid](30-day-challenge/day-19/images/day-19-screenshot1.png) | ![Day 19 contact form button and footer](30-day-challenge/day-19/images/day-19-screenshot2.png) |
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -558,6 +600,7 @@ How I built it:
 - [x] CSS Grid (`grid-template-columns`, `repeat()`, `minmax()`, `auto-fit`, `span`, `grid-template-areas`)
 - [x] Responsive design (mobile-first media queries, phone, tablet, and desktop breakpoints, responsive navigation, `auto-fit` grids, testing in the DevTools device toolbar)
 - [x] CSS variables (custom properties in `:root` with `var()`), hover and focus states, and transitions
+- [x] Building a complete responsive landing page (CSS-only hamburger menu, sibling selectors, `clamp()`, `scroll-margin-top`, image optimisation)
 - [ ] JavaScript
 - [ ] Frontend frameworks
 
