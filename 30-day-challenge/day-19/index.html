@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BerryExcel Technologies</title>
+    <meta name="description" content="BerryExcel Technologies - a responsive landing page for a tech startup">
+    <meta name="author" content="Egwu Vincent Oko">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="../logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with sticky navbar -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#hero" class="brand">
+                <img src="../logo.png" alt="BerryExcel logo" width="40" height="40">
+                <span>Berry<strong>Excel</strong></span>
+            </a>
+
+            <!-- checkbox + label = CSS-only hamburger menu for phones -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact" class="btn btn-small">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="hero" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Innovate. Build. Excel.</p>
+                    <h1>Technology that helps your business <span class="highlight">grow faster</span></h1>
+                    <p>BerryExcel Technologies builds modern websites, mobile apps and cloud solutions for startups and growing businesses across Africa and beyond.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn">Get Started</a>
+                        <a href="#services" class="btn btn-outline">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-image.jpg" alt="Team working on laptops" width="600" height="450">
+                    <div class="badge">
+                        <strong>120+</strong>
+                        <span>Projects delivered</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Everything you need to take your idea from sketch to launch.</p>
+
+                <div class="services-grid">
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Fast, responsive websites and web apps built with modern tools.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">📱</div>
+                        <h3>Mobile Apps</h3>
+                        <p>Android and iOS apps your customers will enjoy using every day.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">☁️</div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Secure, scalable hosting and migration to the cloud.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">🔒</div>
+                        <h3>Cybersecurity</h3>
+                        <p>Audits and protection that keep your data and users safe.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">📊</div>
+                        <h3>Data &amp; AI</h3>
+                        <p>Turn your data into insights with dashboards and smart automation.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true">🤝</div>
+                        <h3>IT Consulting</h3>
+                        <p>Expert advice to plan, budget and choose the right technology.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Our Work</h2>
+                <p class="section-subtitle">A look inside our projects and our team.</p>
+
+                <div class="gallery">
+                    <figure class="featured">
+                        <img src="images/office-workspace.jpg" alt="Our office workspace" width="544" height="363" loading="lazy">
+                        <figcaption>Our Workspace</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/code-on-screen.jpg" alt="Code on a screen" width="545" height="306" loading="lazy">
+                        <figcaption>Web Projects</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/phone-app.jpg" alt="Mobile phone app" width="416" height="624" loading="lazy">
+                        <figcaption>Mobile Apps</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/team-meeting.jpg" alt="Team meeting" width="601" height="401" loading="lazy">
+                        <figcaption>Team Meetings</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/server-room.jpg" alt="Server room" width="408" height="306" loading="lazy">
+                        <figcaption>Cloud Setup</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/tech-event.jpg" alt="Tech event" width="418" height="627" loading="lazy">
+                        <figcaption>Tech Events</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p>Have a project in mind? Send us a message and we will reply within 24 hours.</p>
+                    <ul>
+                        <li><span aria-hidden="true">📍</span> 12 Innovation Avenue, Abuja, Nigeria</li>
+                        <li><span aria-hidden="true">✉️</span> <a href="mailto:admin@berryexcel.online">admin@berryexcel.online</a></li>
+                        <li><span aria-hidden="true">📞</span> <a href="tel:+2348000000000">+234 800 000 0000</a></li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" action="#" method="get">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Service</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">-- Choose a service --</option>
+                            <option value="web">Web Development</option>
+                            <option value="mobile">Mobile Apps</option>
+                            <option value="cloud">Cloud Solutions</option>
+                            <option value="security">Cybersecurity</option>
+                            <option value="data">Data &amp; AI</option>
+                            <option value="consulting">IT Consulting</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>BerryExcel Technologies</h3>
+                <p>Building digital solutions that help businesses excel.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">X (Twitter)</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <small>&copy; 2026 BerryExcel Technologies. All rights reserved.</small>
+            <small>Designed by Egwu Oko</small>
+        </div>
+    </footer>
+</body>
+</html>
