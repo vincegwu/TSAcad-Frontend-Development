@@ -160,6 +160,11 @@ TSAcad-Frontend-Development/
 │   │   ├── index.html
 │   │   └── js/
 │   │       └── script.js
+│   ├── day-21/                 # Operators and conditions (voting checker and grade program)
+│   │   ├── index.html
+│   │   ├── day-21-screenshot.png
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -208,6 +213,7 @@ TSAcad-Frontend-Development/
 | [Day 18](30-day-challenge/day-18/index.html) | CSS Variables, Hover, and Transitions | Defining colours once as custom properties in `:root` (`--primary`, `--accent`, `--navy`) and reusing them with `var()`, `:hover` and `:focus-visible` states on buttons, smooth colour changes with `transition` (one declaration listing every property, separated by commas, each with a unit such as `0.3s`), lifting a button with `transform: translateY(-2px)`, resetting the browser's default button styles with `border: none`, `font: inherit`, and `cursor: pointer`, and finding invalid declarations (crossed out with a warning icon) in the DevTools Styles panel |
 | [Day 19](30-day-challenge/day-19/index.html) | Landing Page Project | Bringing the CSS lessons together in a one-page landing site for a tech startup: CSS variables for colours, fonts, and shadows, a sticky header, a CSS-only hamburger menu (a hidden checkbox, `:checked`, and the `+` and `~` sibling selectors), a Flexbox hero with a floating badge (`position: absolute`), service cards and a photo gallery in CSS Grid (`auto-fit`, `span 2`, `grid-auto-flow: dense`), hover effects with `transform` and `transition`, fluid headings with `clamp()`, `scroll-margin-top` so in-page links land below the sticky header, `@media (hover: none)` for touch screens, hiding decorative emoji with `aria-hidden="true"`, keeping hidden menu links out of the keyboard Tab order with `visibility: hidden`, and setting `width` and `height` on images to stop the layout jumping while they load |
 | [Day 20](30-day-challenge/day-20/index.html) | Introduction to JavaScript | Linking an external script with `<script src="js/script.js">` at the end of `<body>`, printing to the browser console with `console.log()`, declaring variables with `const` and `let`, the string, number, and boolean data types, checking a value's type with `typeof`, joining text and variables with `+` and with template literals (`` `${name}` ``), and working out a birth year from an age with `new Date().getFullYear()` |
+| [Day 21](30-day-challenge/day-21/index.html) | Operators and Conditions | The `+=` assignment and `++` increment operators, reading input with `prompt()` and turning it into a number with `Number()`, `if`, `else if`, and `else` chains, comparison operators (`>=`, `<`, `>`, `===`), joining checks with `\|\|`, and rejecting empty, cancelled, non-numeric, and out-of-range input with `null`, `.trim()`, and `isNaN()` |
 
 #### 30-Day Challenge Screenshots
 
@@ -464,6 +470,26 @@ My first JavaScript file, linked to a simple HTML page and run in the browser co
 - A greeting joined with `+`, and a sentence built with a template literal: `` `I am ${name} and I am ${age} years old.` ``
 - My birth year worked out by taking my age away from the current year (`new Date().getFullYear() - age`). This can be one year out if my birthday has not happened yet this year
 
+**Day 21: Operators and Conditions**
+
+Two small programs that ask for input with `prompt()` and print a result to the console:
+
+- **Operators:** `n += n` doubles `20` to `40`, then `n++` adds one to make `41`
+- **Voting checker:** asks for an age and prints "You can vote." for 18 and over, or "You are too young to vote." below that
+- **Grade program:** asks for a score and prints Grade A (70+), B (60+), C (55+), D (50+), E (45+), or "Keep Practising"
+- Each program checks the input before deciding: an empty box or Cancel gives "You didn't enter any value", and letters, a negative number, or a score above 100 ask for a valid value
+
+Fixing the errors taught me:
+
+- `prompt()` always returns text (or `null` on Cancel), and `Number("")` and `Number(null)` both give `0`, so empty input has to be checked on the raw text before converting it
+- `isNaN()` catches input that is not a number, such as `abc`
+- Every check in a decision must be joined with `else if`. Starting a new `if` begins a separate chain, so a grade was printed even after the error message
+- Each program needs its own input variable. The grade program was checking the age input by mistake
+
+The console output for the operators, the voting checker, and the grade program:
+
+![Day 21 console output](30-day-challenge/day-21/day-21-screenshot.png)
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -619,6 +645,7 @@ How I built it:
 - [x] CSS variables (custom properties in `:root` with `var()`), hover and focus states, and transitions
 - [x] Building a complete responsive landing page (CSS-only hamburger menu, sibling selectors, `clamp()`, `scroll-margin-top`, image optimisation)
 - [x] JavaScript basics (linking a script, `console.log()`, `const` and `let`, data types, `typeof`, template literals, and `Date`)
+- [x] JavaScript operators and conditions (`+=`, `++`, comparison and logical operators, `if` / `else if` / `else`, `prompt()`, and input validation with `isNaN()`)
 - [ ] More JavaScript
 - [ ] Frontend frameworks
 
