@@ -156,6 +156,10 @@ TSAcad-Frontend-Development/
 │   │       ├── day-19-screenshot.png
 │   │       ├── day-19-screenshot1.png
 │   │       └── day-19-screenshot2.png
+│   ├── day-20/                 # Introduction to JavaScript (variables, data types, and the console)
+│   │   ├── index.html
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -203,6 +207,7 @@ TSAcad-Frontend-Development/
 | [Day 17](30-day-challenge/day-17/index.html) | Responsive Design | Mobile-first base styles with two `min-width` breakpoints (`768px` for tablet and `1024px` for desktop), a navbar that stacks its links in a column on phones and lines them up in a row from tablet up (`flex-direction`), a gallery that goes from `auto-fit` columns to 2 columns on tablet and 3 on desktop, putting base rules before media queries so source order does not undo them, centring text with `text-align` on the element that needs it, removing link underlines on the `<a>` itself, and resetting the default `body` margin |
 | [Day 18](30-day-challenge/day-18/index.html) | CSS Variables, Hover, and Transitions | Defining colours once as custom properties in `:root` (`--primary`, `--accent`, `--navy`) and reusing them with `var()`, `:hover` and `:focus-visible` states on buttons, smooth colour changes with `transition` (one declaration listing every property, separated by commas, each with a unit such as `0.3s`), lifting a button with `transform: translateY(-2px)`, resetting the browser's default button styles with `border: none`, `font: inherit`, and `cursor: pointer`, and finding invalid declarations (crossed out with a warning icon) in the DevTools Styles panel |
 | [Day 19](30-day-challenge/day-19/index.html) | Landing Page Project | Bringing the CSS lessons together in a one-page landing site for a tech startup: CSS variables for colours, fonts, and shadows, a sticky header, a CSS-only hamburger menu (a hidden checkbox, `:checked`, and the `+` and `~` sibling selectors), a Flexbox hero with a floating badge (`position: absolute`), service cards and a photo gallery in CSS Grid (`auto-fit`, `span 2`, `grid-auto-flow: dense`), hover effects with `transform` and `transition`, fluid headings with `clamp()`, `scroll-margin-top` so in-page links land below the sticky header, `@media (hover: none)` for touch screens, hiding decorative emoji with `aria-hidden="true"`, keeping hidden menu links out of the keyboard Tab order with `visibility: hidden`, and setting `width` and `height` on images to stop the layout jumping while they load |
+| [Day 20](30-day-challenge/day-20/index.html) | Introduction to JavaScript | Linking an external script with `<script src="js/script.js">` at the end of `<body>`, printing to the browser console with `console.log()`, declaring variables with `const` and `let`, the string, number, and boolean data types, checking a value's type with `typeof`, joining text and variables with `+` and with template literals (`` `${name}` ``), and working out a birth year from an age with `new Date().getFullYear()` |
 
 #### 30-Day Challenge Screenshots
 
@@ -447,6 +452,18 @@ Fixing the errors taught me:
 |------|----------|--------------------|
 | ![Day 19 hero with the sticky navbar and the projects badge](30-day-challenge/day-19/images/day-19-screenshot.png) | ![Day 19 service cards in a 3-column grid](30-day-challenge/day-19/images/day-19-screenshot1.png) | ![Day 19 contact form button and footer](30-day-challenge/day-19/images/day-19-screenshot2.png) |
 
+**Day 20: Introduction to JavaScript**
+
+My first JavaScript file, linked to a simple HTML page and run in the browser console:
+
+- The script linked with `<script src="js/script.js"></script>` just before `</body>`, so the page loads before the script runs
+- "Hello, JavaScript!" printed to the console with `console.log()`
+- Three variables of different data types: my name (a string), my age (a number), and whether I am a student (a boolean)
+- `const` for values that will not change and `let` for a value that can change, such as age
+- `typeof` to check that `age` is a `"number"` and `name` is a `"string"`
+- A greeting joined with `+`, and a sentence built with a template literal: `` `I am ${name} and I am ${age} years old.` ``
+- My birth year worked out by taking my age away from the current year (`new Date().getFullYear() - age`). This can be one year out if my birthday has not happened yet this year
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -601,7 +618,8 @@ How I built it:
 - [x] Responsive design (mobile-first media queries, phone, tablet, and desktop breakpoints, responsive navigation, `auto-fit` grids, testing in the DevTools device toolbar)
 - [x] CSS variables (custom properties in `:root` with `var()`), hover and focus states, and transitions
 - [x] Building a complete responsive landing page (CSS-only hamburger menu, sibling selectors, `clamp()`, `scroll-margin-top`, image optimisation)
-- [ ] JavaScript
+- [x] JavaScript basics (linking a script, `console.log()`, `const` and `let`, data types, `typeof`, template literals, and `Date`)
+- [ ] More JavaScript
 - [ ] Frontend frameworks
 
 ## How to View the Projects
