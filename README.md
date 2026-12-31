@@ -165,6 +165,12 @@ TSAcad-Frontend-Development/
 │   │   ├── day-21-screenshot.png
 │   │   └── js/
 │   │       └── script.js
+│   ├── day-22/                 # Arrays and loops (array methods, for, for...of, and while loops, totals and averages)
+│   │   ├── index.html
+│   │   ├── day-22-screenshot.png
+│   │   ├── day-22-screenshot1.png
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -214,6 +220,7 @@ TSAcad-Frontend-Development/
 | [Day 19](30-day-challenge/day-19/index.html) | Landing Page Project | Bringing the CSS lessons together in a one-page landing site for a tech startup: CSS variables for colours, fonts, and shadows, a sticky header, a CSS-only hamburger menu (a hidden checkbox, `:checked`, and the `+` and `~` sibling selectors), a Flexbox hero with a floating badge (`position: absolute`), service cards and a photo gallery in CSS Grid (`auto-fit`, `span 2`, `grid-auto-flow: dense`), hover effects with `transform` and `transition`, fluid headings with `clamp()`, `scroll-margin-top` so in-page links land below the sticky header, `@media (hover: none)` for touch screens, hiding decorative emoji with `aria-hidden="true"`, keeping hidden menu links out of the keyboard Tab order with `visibility: hidden`, and setting `width` and `height` on images to stop the layout jumping while they load |
 | [Day 20](30-day-challenge/day-20/index.html) | Introduction to JavaScript | Linking an external script with `<script src="js/script.js">` at the end of `<body>`, printing to the browser console with `console.log()`, declaring variables with `const` and `let`, the string, number, and boolean data types, checking a value's type with `typeof`, joining text and variables with `+` and with template literals (`` `${name}` ``), and working out a birth year from an age with `new Date().getFullYear()` |
 | [Day 21](30-day-challenge/day-21/index.html) | Operators and Conditions | The `+=` assignment and `++` increment operators, reading input with `prompt()` and turning it into a number with `Number()`, `if`, `else if`, and `else` chains, comparison operators (`>=`, `<`, `>`, `===`), joining checks with `\|\|`, and rejecting empty, cancelled, non-numeric, and out-of-range input with `null`, `.trim()`, and `isNaN()` |
+| [Day 22](30-day-challenge/day-22/index.html) | Arrays and Loops | Creating an array, reading items by index (`hobbies[0]`) and changing them, `.length`, adding to the end with `.push()` and removing the last item with `.pop()`, counting with a `for` loop, printing a times table with a template literal, going through every item with `for...of`, a countdown with a `while` loop, and adding up an array with a running total (`total += score`) to find the sum, the average, and the total of scores above 15 |
 
 #### 30-Day Challenge Screenshots
 
@@ -490,6 +497,30 @@ The console output for the operators, the voting checker, and the grade program:
 
 ![Day 21 console output](30-day-challenge/day-21/day-21-screenshot.png)
 
+**Day 22: Arrays and Loops**
+
+A script that works with an array of hobbies and an array of scores, printing each step to the console:
+
+- **Arrays:** an array of five hobbies, its first item (`hobbies[0]`) and its length, `"dancing"` added with `.push()` and removed again with `.pop()`, and the first item changed to `"jogging"` by its index
+- **`for` loops:** the numbers 1 to 10, and the 9 times table from `9 x 1 = 9` to `9 x 12 = 108`, with the number stored once in `const n` so any table can be printed by changing one value
+- **`for...of` loop:** "I enjoy ..." printed for every hobby in the array
+- **`while` loop:** a countdown from 5 to 1, followed by "Go!"
+- **Totals:** the scores `[20, 25, 9, 38, 79]` added up with a running total (`total += score`) to give `171`, the average (`total / scores.length`) of `34.2`, and the total of scores above 15 (`162`) using an `if` inside the loop
+
+Fixing the errors taught me:
+
+- The `src` in a `<script>` tag must be the path from the HTML file to the script, so a script in a `js/` folder needs `js/script.js`. With the wrong path the browser cannot find the file, and none of the code runs
+- A semicolon straight after a `while` condition (`while (countdown > 0);`) gives the loop an empty body. The counter never goes down, so the loop never ends and the page freezes
+- Every variable needs `const` or `let`, including the loop variable in `for (const hobby of hobbies)`. Without one, JavaScript quietly creates a global variable
+- `.pop()` takes no arguments and always removes the last item
+- An array declared with `const` can still be changed with `.push()`, `.pop()`, or by index. `const` only stops the variable being given a new array
+
+The console output, from the end of the 1 to 10 count through the 9 times table and the hobbies (with "jogging" now first), then scrolled down to the countdown, "Go!", and the total, average, and total above 15:
+
+| Times table and hobbies | Countdown and totals |
+|-------------------------|----------------------|
+| ![Day 22 console output for the for loops and the for...of loop](30-day-challenge/day-22/day-22-screenshot.png) | ![Day 22 console output for the while loop countdown and the score totals](30-day-challenge/day-22/day-22-screenshot1.png) |
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -646,6 +677,7 @@ How I built it:
 - [x] Building a complete responsive landing page (CSS-only hamburger menu, sibling selectors, `clamp()`, `scroll-margin-top`, image optimisation)
 - [x] JavaScript basics (linking a script, `console.log()`, `const` and `let`, data types, `typeof`, template literals, and `Date`)
 - [x] JavaScript operators and conditions (`+=`, `++`, comparison and logical operators, `if` / `else if` / `else`, `prompt()`, and input validation with `isNaN()`)
+- [x] JavaScript arrays and loops (indexes, `.length`, `.push()`, `.pop()`, `for`, `for...of`, and `while` loops, and running totals)
 - [ ] More JavaScript
 - [ ] Frontend frameworks
 
