@@ -176,6 +176,14 @@ TSAcad-Frontend-Development/
 │   │   ├── day-23-screenshot.png
 │   │   └── js/
 │   │       └── script.js
+│   ├── day-24/                 # The DOM (selecting and changing elements, and a mood-changer button)
+│   │   ├── index.html
+│   │   ├── day-24-screenshot.png
+│   │   ├── day-24-screenshot1.png
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -227,6 +235,7 @@ TSAcad-Frontend-Development/
 | [Day 21](30-day-challenge/day-21/index.html) | Operators and Conditions | The `+=` assignment and `++` increment operators, reading input with `prompt()` and turning it into a number with `Number()`, `if`, `else if`, and `else` chains, comparison operators (`>=`, `<`, `>`, `===`), joining checks with `\|\|`, and rejecting empty, cancelled, non-numeric, and out-of-range input with `null`, `.trim()`, and `isNaN()` |
 | [Day 22](30-day-challenge/day-22/index.html) | Arrays and Loops | Creating an array, reading items by index (`hobbies[0]`) and changing them, `.length`, adding to the end with `.push()` and removing the last item with `.pop()`, counting with a `for` loop, printing a times table with a template literal, going through every item with `for...of`, a countdown with a `while` loop, and adding up an array with a running total (`total += score`) to find the sum, the average, and the total of scores above 15 |
 | [Day 23](30-day-challenge/day-23/index.html) | Functions | Declaring functions with `function`, passing values in through parameters, a default parameter value (`name = "Guest"`), sending a result back with `return` and storing it in a variable, a function that returns `true` or `false` from an `if` / `else`, and writing short functions as arrow functions (`(a, b) => a + b`) |
+| [Day 24](30-day-challenge/day-24/index.html) | The DOM | Selecting elements with `document.querySelector()` and `document.querySelectorAll()`, changing text with `.textContent`, changing styles with `.style`, adding a class with `.classList.toggle()`, swapping an image with `.src` and `.alt`, creating list items with `document.createElement()` and adding them with `.append()`, and a button that changes the page's mood on every click with `addEventListener("click", ...)`, an array of objects, and an index that goes back to the start |
 
 #### 30-Day Challenge Screenshots
 
@@ -546,6 +555,28 @@ The console output, from the greetings through the sum, the discounted price, th
 
 ![Day 23 console output for the functions](30-day-challenge/day-23/day-23-screenshot.png)
 
+**Day 24: The DOM**
+
+A simple page that JavaScript changes once it loads, plus a button that changes the page's mood:
+
+- **Selecting:** the heading, the list, and the image selected with `document.querySelector()`, and every paragraph with `document.querySelectorAll()`
+- **Changing content and style:** the heading text changed to "JavaScript DOM Exercises" in teal, every paragraph turned dark slate grey with `forEach()`, and a `.highlight` class added to the heading with `classList.toggle()` to make it larger
+- **Swapping the image:** the office photo from Day 19 replaced with the server room photo by changing `image.src` and `image.alt`
+- **Adding to the list:** "Fats and Oil" and "Vitamins" created with `document.createElement("li")` and added to the food list with `.append()`
+- **Mood changer:** a "Change Mood" button that, on every click, changes the heading text, the heading and paragraph colours, and the page background. The four moods (Happy, Calm, Energetic, Relaxed) are stored as objects in an array, and `moodIndex` goes back to `0` after the last one
+
+Fixing the errors taught me:
+
+- A relative path in JavaScript (`image.src`) starts from the HTML page, not from the script file, so the image path is `../day-19/images/...` in both the HTML and the JavaScript
+- Text colours need enough contrast with the background. `lightcoral` on `mistyrose` was hard to read, so the Energetic mood uses `darkred`
+- `max-width: 100%` keeps an image inside the page, but its margin is added on top, so a side margin can still push it past the edge
+
+The page after the script has run, with the new teal heading and the server room photo, then after one click of "Change Mood", with the light blue background and navy text (DevTools shows the fixed `../day-19/images/server-room.jpg` path):
+
+| After the script runs | "Feeling Calm" mood |
+|-----------------------|---------------------|
+| ![Day 24 page after the script runs](30-day-challenge/day-24/day-24-screenshot.png) | ![Day 24 mood changer on the Feeling Calm mood](30-day-challenge/day-24/day-24-screenshot1.png) |
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -704,6 +735,7 @@ How I built it:
 - [x] JavaScript operators and conditions (`+=`, `++`, comparison and logical operators, `if` / `else if` / `else`, `prompt()`, and input validation with `isNaN()`)
 - [x] JavaScript arrays and loops (indexes, `.length`, `.push()`, `.pop()`, `for`, `for...of`, and `while` loops, and running totals)
 - [x] JavaScript functions (parameters, default values, `return`, and arrow functions)
+- [x] The DOM (`querySelector()`, `querySelectorAll()`, `.textContent`, `.style`, `.classList`, `createElement()`, `.append()`, and click events with `addEventListener()`)
 - [ ] More JavaScript
 - [ ] Frontend frameworks
 
