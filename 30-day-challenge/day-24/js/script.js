@@ -11,7 +11,7 @@ paragraphs.forEach(function(p) {
 });
 
 heading.classList.toggle("highlight");
-// heading.classList.remove(highlight);
+// heading.classList.remove("highlight");
 
 image.src = "../day-19/images/server-room.jpg";
 image.alt = "Our Server Room";
