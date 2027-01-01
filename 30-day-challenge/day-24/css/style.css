@@ -1,0 +1,17 @@
+.highlight{
+    font-size: larger;
+}
+
+img{
+    display: block;
+    max-width: 80%;
+    margin-top: 10px;
+}
+
+button{
+    color: white;
+    background-color: darkslategray;
+    cursor: pointer;
+    padding: 5px;
+    margin: 10px;
+}
