@@ -171,6 +171,11 @@ TSAcad-Frontend-Development/
 │   │   ├── day-22-screenshot1.png
 │   │   └── js/
 │   │       └── script.js
+│   ├── day-23/                 # Functions (parameters, default values, return values, and arrow functions)
+│   │   ├── index.html
+│   │   ├── day-23-screenshot.png
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -221,6 +226,7 @@ TSAcad-Frontend-Development/
 | [Day 20](30-day-challenge/day-20/index.html) | Introduction to JavaScript | Linking an external script with `<script src="js/script.js">` at the end of `<body>`, printing to the browser console with `console.log()`, declaring variables with `const` and `let`, the string, number, and boolean data types, checking a value's type with `typeof`, joining text and variables with `+` and with template literals (`` `${name}` ``), and working out a birth year from an age with `new Date().getFullYear()` |
 | [Day 21](30-day-challenge/day-21/index.html) | Operators and Conditions | The `+=` assignment and `++` increment operators, reading input with `prompt()` and turning it into a number with `Number()`, `if`, `else if`, and `else` chains, comparison operators (`>=`, `<`, `>`, `===`), joining checks with `\|\|`, and rejecting empty, cancelled, non-numeric, and out-of-range input with `null`, `.trim()`, and `isNaN()` |
 | [Day 22](30-day-challenge/day-22/index.html) | Arrays and Loops | Creating an array, reading items by index (`hobbies[0]`) and changing them, `.length`, adding to the end with `.push()` and removing the last item with `.pop()`, counting with a `for` loop, printing a times table with a template literal, going through every item with `for...of`, a countdown with a `while` loop, and adding up an array with a running total (`total += score`) to find the sum, the average, and the total of scores above 15 |
+| [Day 23](30-day-challenge/day-23/index.html) | Functions | Declaring functions with `function`, passing values in through parameters, a default parameter value (`name = "Guest"`), sending a result back with `return` and storing it in a variable, a function that returns `true` or `false` from an `if` / `else`, and writing short functions as arrow functions (`(a, b) => a + b`) |
 
 #### 30-Day Challenge Screenshots
 
@@ -521,6 +527,25 @@ The console output, from the end of the 1 to 10 count through the 9 times table 
 |-------------------------|----------------------|
 | ![Day 22 console output for the for loops and the for...of loop](30-day-challenge/day-22/day-22-screenshot.png) | ![Day 22 console output for the while loop countdown and the score totals](30-day-challenge/day-22/day-22-screenshot1.png) |
 
+**Day 23: Functions**
+
+A script of small functions, each called with different values and printed to the console:
+
+- **Greeting:** `greet(name = "Guest")` returns `` `Hello, ${name}!` ``, so `greet("Vincent")` gives "Hello, Vincent!" and `greet()` with no value falls back to "Hello, Guest!"
+- **Addition:** `add(a, b)` returns the sum, stored in `const result` (`add(2, 7)` gives `9`) or printed straight away (`add(7, 9)` gives `16`)
+- **Discount calculator:** `getDiscount(price, percent)` works out the discount with `price * (percent / 100)` and returns the new price, so 5% off `5000` gives `4750`
+- **Adult checker:** `isAdult(age)` returns `true` for 18 and over and `false` below that, using `if` / `else`
+- **Arrow functions:** `isMinor` (`(age) => age < 18`) and `addNumber` (`(a, b) => a + b`) written on one line, where the value after `=>` is returned without writing `return`
+
+Fixing the errors taught me:
+
+- Two checks that should be opposites need matching limits. `isMinor` first used `age <= 17`, so an age such as `17.5` was neither a minor nor an adult. `age < 18` is the exact opposite of `isAdult`'s `age >= 18`
+- Indenting the code inside every `if` and `else` block the same way makes it easier to see which lines belong to which branch
+
+The console output, from the greetings through the sum, the discounted price, the adult and minor checks, and the arrow function sum:
+
+![Day 23 console output for the functions](30-day-challenge/day-23/day-23-screenshot.png)
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -678,6 +703,7 @@ How I built it:
 - [x] JavaScript basics (linking a script, `console.log()`, `const` and `let`, data types, `typeof`, template literals, and `Date`)
 - [x] JavaScript operators and conditions (`+=`, `++`, comparison and logical operators, `if` / `else if` / `else`, `prompt()`, and input validation with `isNaN()`)
 - [x] JavaScript arrays and loops (indexes, `.length`, `.push()`, `.pop()`, `for`, `for...of`, and `while` loops, and running totals)
+- [x] JavaScript functions (parameters, default values, `return`, and arrow functions)
 - [ ] More JavaScript
 - [ ] Frontend frameworks
 
