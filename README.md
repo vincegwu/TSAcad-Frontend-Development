@@ -564,12 +564,16 @@ A simple page that JavaScript changes once it loads, plus a button that changes 
 - **Swapping the image:** the office photo from Day 19 replaced with the server room photo by changing `image.src` and `image.alt`
 - **Adding to the list:** "Fats and Oil" and "Vitamins" created with `document.createElement("li")` and added to the food list with `.append()`
 - **Mood changer:** a "Change Mood" button that, on every click, changes the heading text, the heading and paragraph colours, and the page background. The four moods (Happy, Calm, Energetic, Relaxed) are stored as objects in an array, and `moodIndex` goes back to `0` after the last one
+- **Styling:** `box-sizing: border-box` on every element, the browser's default `body` margin removed with `margin: 0` and replaced with `20px` of padding, the image kept to `max-width: 80%`, and a dark slate grey button with white text and a pointer cursor
 
 Fixing the errors taught me:
 
 - A relative path in JavaScript (`image.src`) starts from the HTML page, not from the script file, so the image path is `../day-19/images/...` in both the HTML and the JavaScript
 - Text colours need enough contrast with the background. `lightcoral` on `mistyrose` was hard to read, so the Energetic mood uses `darkred`
-- `max-width: 100%` keeps an image inside the page, but its margin is added on top, so a side margin can still push it past the edge
+- `max-width: 100%` keeps an image inside the page, but its margin is added on top, so a side margin can still push it past the edge. `box-sizing: border-box` does not help here, because it counts padding and border inside the width but never the margin
+- `margin: 10px` adds space on all four sides, so the button sat further in than the text and the image. Using only `margin-top` lines everything up on the left
+- The browser gives `body` an `8px` margin by default, which was added on top of my own padding. Setting `margin: 0` means the padding I choose is the only space around the page
+- A class name passed to `classList` must be a string in quotes (`"highlight"`). Without quotes, JavaScript looks for a variable with that name and stops with a `ReferenceError`
 
 The page after the script has run, with the new teal heading and the server room photo, then after one click of "Change Mood", with the light blue background and navy text (DevTools shows the fixed `../day-19/images/server-room.jpg` path):
 
