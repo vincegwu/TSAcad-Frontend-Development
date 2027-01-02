@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1 id="heading">Events and Form Handling</h1>
+    <section class="counter-card">
+        <h2>Counter</h2>
+        <p id="display" aria-live="polite">0</p>
+
+        <div class="controls">
+            <button id="add" type="button">Add</button>
+            <button id="subtract" type="button">Subtract</button>
+            <button id="reset" type="button">Reset</button>
+        </div>
+    </section>
+
+    <form id="signup-form" novalidate>
+        <h2>Sign Up</h2>
+
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <p id="name-preview"></p>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <button id="submit" type="submit">Submit</button>
+
+        <p id="form-message" aria-live="polite"></p>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
