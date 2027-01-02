@@ -184,6 +184,15 @@ TSAcad-Frontend-Development/
 │   │   │   └── style.css
 │   │   └── js/
 │   │       └── script.js
+│   ├── day-25/                 # Events and form handling (counter, sign-up form validation, and a live name preview)
+│   │   ├── index.html
+│   │   ├── day-25-screenshot-error.png
+│   │   ├── day-25-screenshot-email-error.png
+│   │   ├── day-25-screenshot-success.png
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── js/
+│   │       └── script.js
 │   └── logo.png                # BerryExcel logo and favicon (used by day-19)
 ├── Practice/
 │   ├── exercise1.html          # Lists, headings, and definition lists
@@ -236,6 +245,7 @@ TSAcad-Frontend-Development/
 | [Day 22](30-day-challenge/day-22/index.html) | Arrays and Loops | Creating an array, reading items by index (`hobbies[0]`) and changing them, `.length`, adding to the end with `.push()` and removing the last item with `.pop()`, counting with a `for` loop, printing a times table with a template literal, going through every item with `for...of`, a countdown with a `while` loop, and adding up an array with a running total (`total += score`) to find the sum, the average, and the total of scores above 15 |
 | [Day 23](30-day-challenge/day-23/index.html) | Functions | Declaring functions with `function`, passing values in through parameters, a default parameter value (`name = "Guest"`), sending a result back with `return` and storing it in a variable, a function that returns `true` or `false` from an `if` / `else`, and writing short functions as arrow functions (`(a, b) => a + b`) |
 | [Day 24](30-day-challenge/day-24/index.html) | The DOM | Selecting elements with `document.querySelector()` and `document.querySelectorAll()`, changing text with `.textContent`, changing styles with `.style`, adding a class with `.classList.toggle()`, swapping an image with `.src` and `.alt`, creating list items with `document.createElement()` and adding them with `.append()`, and a button that changes the page's mood on every click with `addEventListener("click", ...)`, an array of objects, and an index that goes back to the start |
+| [Day 25](30-day-challenge/day-25/index.html) | Events and Form Handling | A counter with Add, Subtract, and Reset buttons that share one `updateDisplay()` function, passing a function to `addEventListener()` by name without brackets, turning negative numbers red with `classList.toggle("negative", count < 0)`, handling a form's `submit` event with `event.preventDefault()`, reading inputs with `.value` and `.trim()`, checking for an empty name and an `@` in the email with `.includes()`, stopping at the first error with `return`, green and red messages set with `className`, clearing the form with `form.reset()`, and a live "Hello, name!" preview with the `input` event |
 
 #### 30-Day Challenge Screenshots
 
@@ -581,6 +591,35 @@ The page after the script has run, with the new teal heading and the server room
 |-----------------------|---------------------|
 | ![Day 24 page after the script runs](30-day-challenge/day-24/day-24-screenshot.png) | ![Day 24 mood changer on the Feeling Calm mood](30-day-challenge/day-24/day-24-screenshot1.png) |
 
+**Day 25: Events and Form Handling**
+
+A counter and a sign-up form, each in its own white card, that respond to clicks, typing, and submitting:
+
+- **Counter:** Add, Subtract, and Reset buttons, each with its own function that changes the `count` variable and then calls one shared `updateDisplay()` function to show it. The number turns red below zero with `classList.toggle("negative", count < 0)`
+- **Listening for events:** each function passed to `addEventListener("click", ...)` by name, without brackets, so the browser calls it on every click instead of once when the page loads
+- **Sign-up form:** name and email fields with `<label for>`, `type="email"`, and `required`, with `novalidate` on the form so my own JavaScript does the checking
+- **Handling the submit:** a `submit` listener on the form (so pressing Enter works too) that calls `event.preventDefault()` to stop the page reloading, reads both values with `.value.trim()`, and shows "Please enter your name." or "Please enter a valid email." in red, or "Thanks, name! You are signed up." in green, by setting `className` to `error` or `success`
+- **Clearing the form:** `form.reset()` empties both fields after a successful sign-up
+- **Live preview:** an `input` listener on the name field shows "Hello, name!" under the box as each letter is typed, hides it when the box is empty, and clears any old error message
+- **Styling:** the counter and form as matching cards (`max-width: 360px`), green, red, and grey buttons that fade on hover and shrink when pressed, blue focus rings for keyboard users with `:focus-visible`, and `min-height` on the message and preview paragraphs so the layout does not jump when text appears
+
+Fixing the errors taught me:
+
+- A button with `type="submit"` or `type="reset"` only does something inside a `<form>`. Outside one, it needs `type="button"` and a click listener
+- Pass a function to `addEventListener()` without brackets, but call it yourself with brackets. `updateDisplay;` on its own line does nothing, so the count changed but the page stayed at `0`
+- Everything the handler should do must go inside its `{ }`. Closing the arrow function straight after `preventDefault()` left the checks outside it, so they ran once when the page loaded instead of on every submit
+- `form.elements["..."]` looks fields up by their HTML `name` attribute, not by my JavaScript variable names, and a check needs the input's `.value`, not the input element itself. `emailInput("@")` tried to call the element like a function
+- `return` stops the handler at the first error. Two separate `if` / `else` pairs both ran, so a later success message replaced an earlier error, and `form.reset()` cleared the fields even when the email was wrong
+- A template literal needs backticks and curly braces (`` `${name}` ``). Single quotes and `$(name)` print the text as it is
+- `form.reset()` does not fire the `input` event, so the live preview has to be cleared by hand after a successful submit
+- A typo in a selector (`.control` instead of `.controls`) or a value (`system-iu`) does not show an error. The rule is just quietly ignored
+
+A blank name shows a red error, and a name without an email shows the email error (with the live preview under the name box). After a valid sign-up, the message turns green, the form clears, and the counter shows `-3` in red:
+
+| Name error | Email error | Success |
+|------------|-------------|---------|
+| ![Day 25 red error for an empty name](30-day-challenge/day-25/day-25-screenshot-error.png) | ![Day 25 red error for an invalid email, with the live name preview](30-day-challenge/day-25/day-25-screenshot-email-error.png) | ![Day 25 green success message and a red negative count](30-day-challenge/day-25/day-25-screenshot-success.png) |
+
 ### Practice Exercises
 
 | Exercise | Topic | What I Practised |
@@ -740,6 +779,7 @@ How I built it:
 - [x] JavaScript arrays and loops (indexes, `.length`, `.push()`, `.pop()`, `for`, `for...of`, and `while` loops, and running totals)
 - [x] JavaScript functions (parameters, default values, `return`, and arrow functions)
 - [x] The DOM (`querySelector()`, `querySelectorAll()`, `.textContent`, `.style`, `.classList`, `createElement()`, `.append()`, and click events with `addEventListener()`)
+- [x] Events and form handling (`click`, `submit`, and `input` events, `event.preventDefault()`, reading and checking input values, showing success and error messages, and `form.reset()`)
 - [ ] More JavaScript
 - [ ] Frontend frameworks
 
